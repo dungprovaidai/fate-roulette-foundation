@@ -1,0 +1,282 @@
+{
+  "config": {
+    "schemaVersion": 1,
+    "seriesTitle": "Fate Roulette",
+    "language": "vi",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "defaultPartSeconds": 120,
+    "wheelRoles": [
+      "hunter",
+      "protector"
+    ],
+    "wheelImplementation": "not-started",
+    "defaultWeight": 1
+  },
+  "characters": [
+    {
+      "id": "blind-hunter",
+      "name": "Thợ săn mù",
+      "nameVi": "Thợ săn mù",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original concept",
+      "loreStatus": "proposed",
+      "powers": [
+        "Heightened hearing"
+      ],
+      "limits": [
+        "Cannot see visual cues"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "cu-chulainn",
+      "name": "Cú Chulainn",
+      "nameVi": "Chiến binh giáo",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Irish mythology",
+      "loreStatus": "proposed",
+      "powers": [
+        "Spear combat"
+      ],
+      "limits": [
+        "Mortal limits unless established otherwise"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "dullahan",
+      "name": "Dullahan",
+      "nameVi": "Kỵ sĩ không đầu",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Irish folklore",
+      "loreStatus": "proposed",
+      "powers": [
+        "Spectral mounted pursuer"
+      ],
+      "limits": [
+        "Bound by story-specific supernatural rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "jormungandr",
+      "name": "Jörmungandr",
+      "nameVi": "Rắn thần tận thế",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Norse mythology",
+      "loreStatus": "proposed",
+      "powers": [
+        "Giant serpent"
+      ],
+      "limits": [
+        "Scale limits movement indoors"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "kuchisake-onna",
+      "name": "Kuchisake-onna",
+      "nameVi": "Ma miệng rộng",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Japanese urban legend",
+      "loreStatus": "proposed",
+      "powers": [
+        "Psychological pursuit"
+      ],
+      "limits": [
+        "Story-specific response rule"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "ma-da",
+      "name": "Ma Da",
+      "nameVi": "Ma Da",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Vietnamese folklore",
+      "loreStatus": "proposed",
+      "powers": [
+        "Water-bound haunting"
+      ],
+      "limits": [
+        "Proposed: weaker far from water"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "thay-phap",
+      "name": "Thầy pháp",
+      "nameVi": "Thầy pháp",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original archetype",
+      "loreStatus": "proposed",
+      "powers": [
+        "Protective wards"
+      ],
+      "limits": [
+        "Proposed: wards require preparation"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "nameVi": "Thần sấm",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Norse mythology",
+      "loreStatus": "proposed",
+      "powers": [
+        "Thunder and hammer"
+      ],
+      "limits": [
+        "Protecting bystanders limits attack options"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "",
+        "rights": "not-created"
+      },
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+    },
+    {
+      "id": "viewer",
+      "name": "The Viewer",
+      "nameVi": "Bạn — người bị truy đuổi",
+      "aliases": [
+        "protagonist"
+      ],
+      "roles": [
+        "protagonist"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original series avatar",
+      "loreStatus": "proposed",
+      "powers": [],
+      "limits": [
+        "Ordinary human by default"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Not eligible for hunter or protector wheels. Register alternate outfits as assets, not new identities unless explicitly required."
+    }
+  ],
+  "episodes": [],
+  "snapshots": []
+}

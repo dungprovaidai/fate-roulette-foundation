@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "ep-001",
+  "part": 1,
+  "title": "Episode title",
+  "kind": "episode",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+    { "id": "opening", "type": "opening", "dur": 150 },
+    { "id": "wheel-hunter", "type": "wheel", "dur": 420, "role": "hunter", "spin": { "start": 40, "dur": 270, "turns": 5, "salt": 1 } },
+    { "id": "wheel-protector", "type": "wheel", "dur": 420, "role": "protector", "spin": { "start": 40, "dur": 270, "turns": 4, "salt": 2 } },
+    { "id": "reveal", "type": "reveal", "dur": 210, "role": "hunter" },
+    { "id": "scene-01", "type": "scene", "dur": 300, "scene": { "env": { "kind": "alley" }, "scroll": { "mode": "track", "actor": "viewer" }, "actors": [ { "id": "viewer", "kind": "humanoid", "design": "viewer", "x": 400, "track": [ { "clip": "walk", "from": 0 } ] } ], "vfx": [] } },
+    { "id": "cliffhanger", "type": "cliffhanger", "dur": 150, "scene": { "env": { "kind": "forest" }, "actors": [], "vfx": [] } },
+    { "id": "ending", "type": "ending", "dur": 150 }
+  ],
+  "subtitles": [],
+  "audio": { "cues": [] }
+}

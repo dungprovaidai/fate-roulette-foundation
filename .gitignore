@@ -6,3 +6,5 @@ node_modules/
 *.mov
 .DS_Store
 __pycache__/
+out/
+dist/
