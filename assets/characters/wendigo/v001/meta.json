@@ -1,0 +1,303 @@
+{
+  "id": "wendigo",
+  "name": "Wendigo",
+  "nameVi": "Quỷ đói băng giá",
+  "role": "hunter",
+  "version": 1,
+  "origin": "Original fantasy wilderness hunger-spirit (inspired by generic winter-hunger folklore; no sacred regalia or cultural imagery used)",
+  "archetype": "Emaciated winter stalker",
+  "heightPx": 330,
+  "rigType": "tall emaciated stalker biped (extended limbs, antlered skull, frost layers)",
+  "description": "Elongated, starved silhouette with ash-blue skin stretched over ribs, frost crystal growth, an elk-antlered skull and hollow glowing eyes. Moves in a patient, unsettling stalk then explodes into a long-limbed lope.",
+  "loreStatus": "proposed",
+  "notes": [
+    "Ability set is proposed lore pending owner approval.",
+    "Design is an original fantasy interpretation; it intentionally avoids Indigenous regalia, patterns or ceremony."
+  ],
+  "assetVersion": "v001",
+  "status": "concept",
+  "rig": "engine/characters/mythic-beasts/wendigo/v001/",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — patient wrongness",
+      "group": "ambient",
+      "frames": 120,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — ambient frost steam",
+      "group": "ambient",
+      "frames": 90,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "stalk",
+      "label": "Walk — stalking",
+      "group": "locomotion",
+      "frames": 56,
+      "loop": true,
+      "groundSpeed": 2.2,
+      "contacts": []
+    },
+    {
+      "id": "lope",
+      "label": "Run — long-limbed lope",
+      "group": "locomotion",
+      "frames": 34,
+      "loop": true,
+      "groundSpeed": 8.8,
+      "contacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — head leads, hips follow",
+      "group": "locomotion",
+      "frames": 40,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — head snap and scent",
+      "group": "ambient",
+      "frames": 70,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — predator crouch",
+      "group": "combat",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack_swipe",
+      "label": "Basic attack — claw rake",
+      "group": "combat",
+      "frames": 44,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 16,
+          "type": "hit",
+          "socket": "fx_claw_r",
+          "note": "claw contact"
+        }
+      ]
+    },
+    {
+      "id": "attack_bite",
+      "label": "Secondary attack — lunging bite",
+      "group": "combat",
+      "frames": 52,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 23,
+          "type": "hit",
+          "socket": "fx_mouth",
+          "note": "jaw snap"
+        }
+      ]
+    },
+    {
+      "id": "attack_heavy",
+      "label": "Heavy attack — glaive cleave",
+      "group": "combat",
+      "frames": 70,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 33,
+          "type": "weapon",
+          "socket": "weapon_blade",
+          "note": "glaive impact"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — serpentine sidestep",
+      "group": "combat",
+      "frames": 32,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Defense — antler guard",
+      "group": "combat",
+      "frames": 48,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — recoil",
+      "group": "reaction",
+      "frames": 30,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "injured",
+      "label": "Injured — dragging limp",
+      "group": "reaction",
+      "frames": 84,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "retreat",
+      "label": "Retreat — backward slink",
+      "group": "locomotion",
+      "frames": 52,
+      "loop": true,
+      "groundSpeed": -1.7,
+      "contacts": []
+    },
+    {
+      "id": "ability_pursuit",
+      "label": "Ability — predatory pursuit",
+      "group": "ability",
+      "frames": 96,
+      "loop": false,
+      "groundSpeed": 10,
+      "contacts": []
+    },
+    {
+      "id": "ability_camo",
+      "label": "Ability — frost camouflage",
+      "group": "ability",
+      "frames": 100,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_aura",
+      "label": "Ability — freezing aura",
+      "group": "ability",
+      "frames": 112,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — hollow howl",
+      "group": "emote",
+      "frames": 100,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — collapse into snow",
+      "group": "reaction",
+      "frames": 90,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "hunger"
+  ],
+  "abilities": [
+    {
+      "id": "predatory-pursuit",
+      "label": "Predatory Pursuit",
+      "description": "The Wendigo drops to a long-limbed sprint; stride afterimages and a ribbon of frost mark its path. Eyes streak like cold comets.",
+      "frames": 96,
+      "clip": "ability_pursuit",
+      "loreStatus": "proposed",
+      "params": {
+        "afterimages": 3,
+        "trailLength": 240,
+        "ground": "frost"
+      }
+    },
+    {
+      "id": "frost-camouflage",
+      "label": "Frost Camouflage",
+      "description": "Its body dissolves into drifting snow and refracted light; only the hollow eyes and a shimmer of frost remain.",
+      "frames": 100,
+      "clip": "ability_camo",
+      "loreStatus": "proposed",
+      "params": {
+        "minOpacity": 0.1,
+        "eyesRemain": 1
+      }
+    },
+    {
+      "id": "freezing-aura",
+      "label": "Freezing Aura",
+      "description": "A dead-calm cold radiates outward: rings of rime race over the ground, ice spears erupt, and the air itself crystallises.",
+      "frames": 112,
+      "clip": "ability_aura",
+      "loreStatus": "proposed",
+      "params": {
+        "radius": 280,
+        "spikes": 16
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "id": "boneglaive",
+      "label": "Hollow-Hunger bone glaive",
+      "length": 300
+    }
+  ],
+  "sockets": [
+    "root",
+    "head",
+    "chest",
+    "pelvis",
+    "hand_l",
+    "hand_r",
+    "weapon_grip",
+    "weapon_tip",
+    "ground_l",
+    "ground_r",
+    "fx_eyes",
+    "fx_mouth",
+    "fx_chest",
+    "fx_back"
+  ],
+  "assets": {
+    "portrait": "assets/characters/wendigo/v001/portrait.png",
+    "designSheet": "assets/characters/wendigo/v001/design-sheet.png",
+    "turnaround": "assets/characters/wendigo/v001/turnaround.png",
+    "expressions": "assets/characters/wendigo/v001/expressions/"
+  },
+  "provenance": "Generated entirely by source code (procedural SVG/TS). No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

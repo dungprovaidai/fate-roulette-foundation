@@ -25,5 +25,21 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/kuchisake-onna/v001/portrait.png",
+    "designSheet": "assets/characters/kuchisake-onna/v001/design-sheet.png",
+    "rig": "engine/characters/folklore/kuchisake-onna/v001/index.ts",
+    "voice": null,
+    "description": "Am I pretty? Tall, still and elegant. Aged cotton mask with cursed stitching, gray-beige double-breasted coat, floor-length hair, oversized antique brass-and-steel scissors with red silk cord. Calm until she is not.",
+    "rights": "original-code-generated; owner approval pending",
+    "approved": false,
+    "status": "proposed-unapproved",
+    "proposedPowers": [
+      "Psychological pursuit",
+      "Reflection teleportation (proposed)",
+      "Silence curse (proposed)"
+    ]
+  }
 }

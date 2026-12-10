@@ -1,0 +1,42 @@
+{
+  "id": "nezha",
+  "name": "Nezha",
+  "nameVi": "Na Tra",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Chinese mythology (original interpretation)",
+  "loreStatus": "proposed",
+  "powers": [
+    "Fire-wheel Movement",
+    "Divine Spear Strikes",
+    "Celestial Ribbon Control"
+  ],
+  "limits": [
+    "Proposed lore; bound by story-specific rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/nezha/v001/portrait.png",
+    "designSheet": "assets/characters/nezha/v001/design-sheet.png",
+    "rig": "engine/characters/undead-hunters/characters/nezha/v001",
+    "voice": null,
+    "description": "Procedural code-built Nezha (protector); awaiting owner approval.",
+    "rights": "original-code-generated",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "werewolf",
+  "name": "Werewolf",
+  "nameVi": "Người sói bạc",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "European folklore — original design",
+  "loreStatus": "proposed",
+  "powers": [
+    "Rapid Regeneration",
+    "Claw Assault",
+    "Protective Transformation"
+  ],
+  "limits": [
+    "Regeneration needs stillness",
+    "Guardian form roots him in place",
+    "Silver wounds heal slowly"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/werewolf/v001/portrait.png",
+    "designSheet": "assets/characters/werewolf/v001/design-sheet.png",
+    "rig": "engine/characters/mythic-beasts/werewolf/v001/",
+    "voice": null,
+    "description": "Silver-gray muscular lycan with digitigrade legs, expressive muzzle, ruffed mane, moonsilver chain; bipedal and quadrupedal gaits.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

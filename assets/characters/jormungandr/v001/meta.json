@@ -1,0 +1,8 @@
+{
+  "id": "jormungandr",
+  "version": "v001",
+  "package": "engine/characters/death-thunder/characters/jormungandr",
+  "entry": "engine/characters/death-thunder/characters/jormungandr/index.ts",
+  "approved": false,
+  "appearedInEpisode": false
+}

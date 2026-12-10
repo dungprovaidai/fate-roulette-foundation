@@ -1,0 +1,43 @@
+{
+  "id": "poseidon",
+  "name": "Poseidon",
+  "nameVi": "Hải thần Poseidon",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Greek mythology (original interpretation)",
+  "loreStatus": "proposed",
+  "powers": [
+    "Water Manipulation — Tide Command",
+    "Tidal Barrier",
+    "Oceanic Spear Strike — Leviathan Lance"
+  ],
+  "limits": [
+    "Tidal Barrier needs a nearby water source",
+    "Protecting bystanders limits offensive options"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/poseidon/v001/portrait.png",
+    "designSheet": "assets/characters/poseidon/v001/design-sheet.png",
+    "rig": "engine/characters/ocean-nightmares/characters/poseidon/index.ts",
+    "voice": null,
+    "description": "Broad-shouldered titan with a spiked coral crown, shell pauldrons, long tide-cloak and a tall three-pronged trident.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

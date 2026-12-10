@@ -1,13 +1,56 @@
-# Fate Roulette — Foundation (data + skills only)
-Bộ sườn GitHub cho series TikTok. Không chứa code vòng quay, engine, UI, hình minh họa, video hay dependency. Tên và định dạng video hiện chỉ là đề xuất có thể sửa. 9 hồ sơ nhân vật ban đầu kế thừa từ starter cũ, đều là concept chưa xác nhận xuất hiện; lịch sử phát hành trống.
-## Bắt đầu
-Upload nội dung thư mục lên repo GitHub. Cho AI đường dẫn repo và yêu cầu đọc AGENTS.md cùng skill chính. PROMPT.md là prompt dùng lại. Khi có AI thiết kế vòng quay, chỉ dẫn nó đọc contracts/wheel.md; code do AI đó tạo. Sau khi có nhân vật thật, lưu asset và cập nhật hồ sơ; sau khi xác nhận phát hành phần video, ghi vào episode record để vòng quay tương lai biết nhân vật đã xuất hiện.
-## Thư mục
-- `skills/`: 9 skill nội bộ theo định dạng SKILL.md, đọc theo nhiệm vụ; không phải công cụ tự chạy.
-- `data/`: hồ sơ nhân vật, tập phim, snapshot, cấu hình.
-- `contracts/`: giao ước dữ liệu cho engine tương lai, không quy định thẩm mỹ.
-- `assets/`: kho trống chờ asset thật.
-- `templates/`: mẫu JSON cho việc cập nhật.
-- `engine/`, `production/`: chỗ dành cho code và sản xuất sau này.
-- `references/external-tools.md`: link skill Remotion chính thức và tài liệu media, chưa cài đặt.
-Không cần npm install, build hoặc render ở giai đoạn này. Chỉ kiểm tra tính hợp lệ JSON và đường dẫn khi thêm dữ liệu. Nếu AI chỉ đọc GitHub, yêu cầu nó trả patch để chủ repo tự cập nhật. Không đưa API key vào GitHub.
+# Fate Roulette Studio
+
+Một app React/Vite cho thư viện 24 nhân vật và bộ sản xuất Remotion của series Fate Roulette. Repo có 25 hồ sơ duy nhất, bao gồm nhân vật chính `viewer`.
+
+## Chạy app
+
+Cần Node.js 22.12+ hoặc 24+.
+
+```sh
+npm ci
+npm run dev
+```
+
+Mở địa chỉ Vite in trong terminal. Tab **Nhân vật** có tìm kiếm tên/alias, lọc bộ/vai trò, xem chuyển động, kỹ năng, góc nhìn, biểu cảm, vũ khí, chân dung và bản thiết kế. Tab **Vòng quay & sản xuất** giữ showcase, hai vòng quay và rig lab của framework cũ.
+
+```sh
+npm test
+npm run typecheck
+npm run build
+npm run preview
+```
+
+`dev`, `test` và `build` tự đồng bộ `data/` vào registry. Bản build nằm ở `dist/`; không commit thư mục này.
+
+## Sáu bộ nhân vật
+
+| Bộ | Nhân vật |
+| --- | --- |
+| Dân gian & trừ tà | Kuchisake-onna, Blind Hunter, Ma Da, Thầy pháp |
+| Chiến binh & lời nguyền | Cú Chulainn, Dullahan, Mirror Demon, Chronomancer |
+| Quái vật & huyền thoại | Wendigo, Werewolf, Medusa, Tôn Ngộ Không |
+| Đại dương & ác mộng | Kraken, Poseidon, Ông Ba Bị, Tướng Quân Đồ Chơi |
+| Tử thần & sấm sét | Grim Reaper, Mèo đen chín mạng, Jormungandr, Thor |
+| Bất tử & thợ săn | Dracula, Cương thi cổ đại, Na Tra, Van Helsing |
+
+Các bộ dùng chung app, `package.json`, lockfile, hồ sơ theo ID và bộ điều khiển trong `src/studio/`. Các runtime khác giao diện được giữ trong `engine/characters/<bộ>/` và `engine/studio/`; lớp nối nằm ở `src/studio/catalog.tsx`. Các file nền giống hệt dùng lại bản có sẵn thay vì chép đè. Thư viện Canvas của bộ Chiến binh & lời nguyền giữ source tại `assets/characters/<id>/v001/` theo cấu trúc gốc.
+
+## Quy tắc dữ liệu và chống trùng
+
+- Mỗi danh tính có một file `data/characters/<id>.json`; tìm ID, tên và alias trước khi thêm. `viewer` tách khỏi hai pool vòng quay.
+- Ảnh gốc chỉ lưu ở `assets/characters/<id>/v001/`; app tham chiếu trực tiếp qua Vite, không chép thêm vào `public/`.
+- Các thiết kế nhập từ ZIP đều **chưa được duyệt**: lưu trong `proposedVisual`, giữ `visual.version = 0`. Các thông tin chính của 9 hồ sơ ban đầu được giữ nguyên.
+- Chưa có tập phim phát hành hoặc snapshot chính thức. Xem ảnh trong studio không làm lộ chân dung trên vòng quay. Chỉ phần phim `published` có reveal và ảnh đã duyệt mới mở khóa theo `data/README.md`.
+- Không đưa ZIP gốc, `node_modules/`, `dist/`, `out/` hoặc video render lên Git. Bản foundation cũ và production framework đã có trong lịch sử Git nên không nhập lại.
+- `production/imports/character-batches.json` ghi ZIP nguồn và SHA-256 để nhận diện lần nhập, tránh nhập lại cùng bộ.
+
+## Sản xuất và AI
+
+Đọc `AGENTS.md`, `SERIES.md`, `data/config.json` và `skills/fate-roulette/SKILL.md` trước khi sửa dữ liệu. `PROMPT.md` là prompt dùng lại; `contracts/wheel.md` quy định dữ liệu vòng quay.
+
+```sh
+npx remotion studio production/remotion/index.ts
+npx remotion render production/remotion/index.ts Showcase out/showcase.mp4
+```
+
+Showcase hiện dùng rig thử nghiệm và nhân vật thay thế; thư viện nhân vật được gộp vào studio, chưa thay toàn bộ diễn viên trong showcase. Không có giọng đọc, chỉ có phụ đề nháp và âm thanh tổng hợp. Render video là bước riêng.

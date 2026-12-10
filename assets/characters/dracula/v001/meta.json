@@ -1,0 +1,402 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "role": "hunter",
+  "version": "v001",
+  "status": "concept",
+  "approved": false,
+  "appeared": false,
+  "source": "engine/characters/undead-hunters/characters/dracula/v001",
+  "heightUnits": 192,
+  "unit": "cm-equivalent",
+  "portrait": "assets/characters/dracula/v001/portrait.png",
+  "designSheet": "assets/characters/dracula/v001/design-sheet.png",
+  "turnaround": "assets/characters/dracula/v001/turnaround.png",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle",
+      "durationSec": 4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient Breathing",
+      "durationSec": 3,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk",
+      "durationSec": 1.3,
+      "loop": true,
+      "rootSpeed": 69.71153846153845,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R heel strike"
+        },
+        {
+          "t": 0.65,
+          "kind": "foot",
+          "label": "L heel strike"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run / Pursuit",
+      "durationSec": 0.68,
+      "loop": true,
+      "rootSpeed": 476.9475357710652,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R strike"
+        },
+        {
+          "t": 0.34,
+          "kind": "foot",
+          "label": "L strike"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn (pivot 360°)",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert",
+      "durationSec": 3.2,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready Stance",
+      "durationSec": 2.4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack",
+      "label": "Cane Strike",
+      "durationSec": 1.05,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.44,
+          "kind": "hit",
+          "label": "cane contact"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Claw Swipe",
+      "durationSec": 0.95,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.4,
+          "kind": "hit",
+          "label": "claw contact"
+        }
+      ]
+    },
+    {
+      "id": "heavy",
+      "label": "Rapier Lunge (heavy)",
+      "durationSec": 1.5,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.62,
+          "kind": "hit",
+          "label": "rapier thrust"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Mist Sidestep (dodge)",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Cape Guard (defense)",
+      "durationSec": 1.5,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit Reaction",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.07,
+          "kind": "hit",
+          "label": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured (limp)",
+      "durationSec": 2.6,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "switch-weapon",
+      "label": "Weapon Switch (cane → rapier)",
+      "durationSec": 1.7,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.74,
+          "kind": "draw",
+          "label": "weapon swap"
+        }
+      ]
+    },
+    {
+      "id": "cape-flourish",
+      "label": "Cape Flourish",
+      "durationSec": 2,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "bat-swarm",
+      "label": "Bat Swarm Transformation",
+      "durationSec": 3.2,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.7,
+          "kind": "cast",
+          "label": "dissolve begins"
+        },
+        {
+          "t": 2.35,
+          "kind": "cast",
+          "label": "reform begins"
+        }
+      ]
+    },
+    {
+      "id": "blood-magic",
+      "label": "Blood Magic",
+      "durationSec": 2.8,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1.35,
+          "kind": "cast",
+          "label": "blood tendrils release"
+        }
+      ]
+    },
+    {
+      "id": "mist-step",
+      "label": "Mist Movement",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1.15,
+          "kind": "cast",
+          "label": "mist dash"
+        },
+        {
+          "t": 1.7,
+          "kind": "land",
+          "label": "reform"
+        }
+      ]
+    },
+    {
+      "id": "victory",
+      "label": "Victory",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat (collapse)",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "signature"
+  ],
+  "weapons": {
+    "primary": {
+      "id": "ebony-cane",
+      "name": "Ebony Cane (bat-wing pommel)",
+      "len": 94,
+      "holster": {
+        "joint": "pelvis",
+        "offset": [
+          -15,
+          -8,
+          -4
+        ],
+        "pitch": -1.1,
+        "yaw": -0.5,
+        "z": -4
+      },
+      "sockets": [
+        {
+          "name": "pommel",
+          "dist": -12
+        },
+        {
+          "name": "tip",
+          "dist": 98
+        },
+        {
+          "name": "grip",
+          "dist": 0
+        }
+      ]
+    },
+    "secondary": {
+      "id": "sanguine-rapier",
+      "name": "Sanguine Rapier",
+      "len": 104,
+      "holster": {
+        "joint": "pelvis",
+        "offset": [
+          16,
+          -2,
+          -6
+        ],
+        "pitch": -1.25,
+        "yaw": 0.45,
+        "z": -4
+      },
+      "sockets": [
+        {
+          "name": "guard",
+          "dist": 2
+        },
+        {
+          "name": "tip",
+          "dist": 104
+        },
+        {
+          "name": "edge-mid",
+          "dist": 55
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "id": "bat-swarm",
+      "label": "Bat Swarm Transformation",
+      "clip": "bat-swarm",
+      "durationSec": 3.2,
+      "params": {
+        "bats": 44,
+        "radius": 150,
+        "color": "#120a1d"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: the hunter dissolves into a living storm of bats, travels as a swarm and reassembles where the pursuit demands."
+    },
+    {
+      "id": "blood-magic",
+      "label": "Blood Magic",
+      "clip": "blood-magic",
+      "durationSec": 2.8,
+      "params": {
+        "tendrils": 6,
+        "reach": 150,
+        "color": "#b3102c"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: the hunter bends spilled blood into sigils and barbed tendrils; the cost is paid in the hunter’s own pallor."
+    },
+    {
+      "id": "mist-step",
+      "label": "Mist Movement",
+      "clip": "mist-step",
+      "durationSec": 2.6,
+      "params": {
+        "distance": 84,
+        "color": "#a99bc4"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: the hunter unravels into cold mist, flowing through gaps no body could pass, leaving only burning red eyes."
+    }
+  ],
+  "poseChannels": {
+    "fx1": "cape flare 0..1.4",
+    "fx2": "left cape wing raised to hand",
+    "fx3": "right cape wing raised to hand",
+    "fx4": "cape layered in front of body"
+  },
+  "palette": {
+    "skin": "#dcd3dd",
+    "skinShade": "#8f7fa6",
+    "coat": "#1d1527",
+    "coatHi": "#3a2c52",
+    "lining": "#8d1233",
+    "liningDeep": "#4d0a1c",
+    "vest": "#561026",
+    "trim": "#bdb6cf",
+    "shirt": "#ece5ef",
+    "trousers": "#171120",
+    "boots": "#0f0b16",
+    "hair": "#0f0c19",
+    "eye": "#d8142f",
+    "gold": "#c9b37a",
+    "ruby": "#e0143c",
+    "line": "#07040d"
+  },
+  "generated": "code-only (React/TypeScript SVG, procedural rig, resvg raster)"
+}

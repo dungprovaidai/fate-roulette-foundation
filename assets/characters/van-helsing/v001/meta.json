@@ -1,0 +1,392 @@
+{
+  "id": "van-helsing",
+  "name": "Van Helsing",
+  "role": "protector",
+  "version": "v001",
+  "status": "concept",
+  "approved": false,
+  "appeared": false,
+  "source": "engine/characters/undead-hunters/characters/van-helsing/v001",
+  "heightUnits": 186,
+  "unit": "cm-equivalent",
+  "portrait": "assets/characters/van-helsing/v001/portrait.png",
+  "designSheet": "assets/characters/van-helsing/v001/design-sheet.png",
+  "turnaround": "assets/characters/van-helsing/v001/turnaround.png",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle",
+      "durationSec": 4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient Breathing",
+      "durationSec": 3,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk",
+      "durationSec": 1.1,
+      "loop": true,
+      "rootSpeed": 96.77419354838709,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R heel strike"
+        },
+        {
+          "t": 0.55,
+          "kind": "foot",
+          "label": "L heel strike"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run / Pursuit",
+      "durationSec": 0.62,
+      "loop": true,
+      "rootSpeed": 526.3157894736842,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R strike"
+        },
+        {
+          "t": 0.31,
+          "kind": "foot",
+          "label": "L strike"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn (pivot 360°)",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert",
+      "durationSec": 3.2,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready Stance",
+      "durationSec": 2.4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack",
+      "label": "Crossbow Shot",
+      "durationSec": 1.1,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.44,
+          "kind": "release",
+          "label": "bolt released"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Stake-blade Slash",
+      "durationSec": 1,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.42,
+          "kind": "hit",
+          "label": "blade contact"
+        }
+      ]
+    },
+    {
+      "id": "heavy",
+      "label": "Stake Plunge (heavy)",
+      "durationSec": 1.5,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.7,
+          "kind": "hit",
+          "label": "stake driven"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Combat Roll Sidestep",
+      "durationSec": 0.9,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Crossbow Guard",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit Reaction",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.07,
+          "kind": "hit",
+          "label": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured (limp)",
+      "durationSec": 2.6,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "reload",
+      "label": "Reload (drum crank)",
+      "durationSec": 1.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "switch-weapon",
+      "label": "Tactical Weapon Switch",
+      "durationSec": 1.8,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.76,
+          "kind": "draw",
+          "label": "weapon swap"
+        }
+      ]
+    },
+    {
+      "id": "holy-shot",
+      "label": "Consecrated Volley",
+      "durationSec": 2.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.5,
+          "kind": "release",
+          "label": "bolt 1"
+        },
+        {
+          "t": 0.9,
+          "kind": "release",
+          "label": "bolt 2"
+        },
+        {
+          "t": 1.3,
+          "kind": "release",
+          "label": "bolt 3"
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "label": "Anti-Vampire Ward",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.8,
+          "kind": "cast",
+          "label": "ward planted"
+        }
+      ]
+    },
+    {
+      "id": "victory",
+      "label": "Victory",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat (collapse)",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "signature"
+  ],
+  "weapons": {
+    "primary": {
+      "id": "helsing-repeater",
+      "name": "Consecrated Repeating Crossbow",
+      "len": 58,
+      "foreGrip": 22,
+      "holster": {
+        "joint": "chest",
+        "offset": [
+          0,
+          -4,
+          -14
+        ],
+        "pitch": 0.85,
+        "yaw": 3.141592653589793,
+        "z": -4
+      },
+      "sockets": [
+        {
+          "name": "muzzle",
+          "dist": 58
+        },
+        {
+          "name": "rail-mid",
+          "dist": 24
+        },
+        {
+          "name": "grip",
+          "dist": 0
+        },
+        {
+          "name": "foregrip",
+          "dist": 22
+        },
+        {
+          "name": "drum",
+          "dist": 14
+        }
+      ]
+    },
+    "secondary": {
+      "id": "silver-stake-blade",
+      "name": "Silver Stake-blade",
+      "len": 77,
+      "holster": {
+        "joint": "pelvis",
+        "offset": [
+          -17,
+          -6,
+          -4
+        ],
+        "pitch": -1.25,
+        "yaw": -2.7,
+        "z": -3
+      },
+      "sockets": [
+        {
+          "name": "tip",
+          "dist": 77
+        },
+        {
+          "name": "guard",
+          "dist": 2
+        },
+        {
+          "name": "edge-mid",
+          "dist": 40
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "id": "holy-shot",
+      "label": "Consecrated Projectiles",
+      "clip": "holy-shot",
+      "durationSec": 3.2,
+      "params": {
+        "bolts": 3,
+        "range": 250,
+        "color": "#8fe6ff"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: bolts steeped in blessed silver leave radiant trails and flare into holy light on impact."
+    },
+    {
+      "id": "ward",
+      "label": "Anti-Vampire Wards",
+      "clip": "ward",
+      "durationSec": 2.6,
+      "params": {
+        "radius": 66,
+        "color": "#ffe6a0"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: consecrated sigils pressed into the ground raise a barrier that burns the undead who cross it."
+    },
+    {
+      "id": "tactical-switch",
+      "label": "Tactical Weapon Switching",
+      "clip": "switch-weapon",
+      "durationSec": 1.8,
+      "params": {
+        "from": "crossbow",
+        "to": "stake-blade"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: practised, mechanical hand-offs between crossbow and stake-blade without breaking stride."
+    }
+  ],
+  "poseChannels": {},
+  "palette": {
+    "skin": "#c8987a",
+    "skinShade": "#7a4a44",
+    "coat": "#2f343b",
+    "coatHi": "#4b535d",
+    "lining": "#6d1c1f",
+    "leather": "#4a3223",
+    "leatherHi": "#7b5636",
+    "brass": "#c9a04c",
+    "silver": "#d3dae4",
+    "holy": "#8fe6ff",
+    "hat": "#1d1b20",
+    "shirt": "#cfc4ad",
+    "trousers": "#2b2824",
+    "boots": "#2a1c14",
+    "hair": "#2b221d",
+    "grey": "#8b8a8c",
+    "wood": "#5b3a25"
+  },
+  "generated": "code-only (React/TypeScript SVG, procedural rig, resvg raster)"
+}

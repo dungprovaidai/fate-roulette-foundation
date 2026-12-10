@@ -1,0 +1,312 @@
+{
+  "id": "kuchisake-onna",
+  "version": "v001",
+  "name": "Kuchisake-onna",
+  "nameVi": "Ma miệng rộng",
+  "role": "hunter",
+  "status": "proposed",
+  "approved": false,
+  "appearances": [],
+  "portrait": "assets/characters/kuchisake-onna/v001/portrait.png",
+  "designSheet": "assets/characters/kuchisake-onna/v001/design-sheet.png",
+  "rig": "engine/characters/folklore/kuchisake-onna/v001/index.ts",
+  "renderer": "engine/characters/folklore/core/CharacterView.tsx",
+  "height": 306,
+  "palette": [
+    "#b6a692",
+    "#13101f",
+    "#eadfdc",
+    "#7c2a3c",
+    "#c9a55a",
+    "#bcc3d0"
+  ],
+  "tagline": "Am I pretty?",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — uncanny stillness",
+      "category": "idle",
+      "frames": 140,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "ambient",
+      "label": "Ambient — head snaps & finger twitch",
+      "category": "idle",
+      "frames": 150,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — gliding, level head",
+      "category": "locomotion",
+      "frames": 48,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 24,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run — predator sprint",
+      "category": "locomotion",
+      "frames": 24,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 12,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn — head leads, body follows",
+      "category": "locomotion",
+      "frames": 40,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — snap to prey",
+      "category": "idle",
+      "frames": 30,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — scissors raised",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "attack1",
+      "label": "Slash — coiled diagonal cut",
+      "category": "combat",
+      "frames": 42,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 15,
+          "kind": "strike",
+          "sock": "tipA"
+        },
+        {
+          "f": 28,
+          "kind": "release"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Snip — open-jaw lunge",
+      "category": "combat",
+      "frames": 46,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 20,
+          "kind": "strike",
+          "sock": "edgeMid"
+        }
+      ]
+    },
+    {
+      "id": "attack3",
+      "label": "Executioner leap — overhead cleave",
+      "category": "combat",
+      "frames": 72,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 37,
+          "kind": "impact",
+          "sock": "tipA"
+        },
+        {
+          "f": 37,
+          "kind": "footL"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — boneless side slip",
+      "category": "combat",
+      "frames": 32,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 14,
+          "kind": "footL"
+        }
+      ]
+    },
+    {
+      "id": "defend",
+      "label": "Guard — scissors crossed",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit — whiplash recoil",
+      "category": "reaction",
+      "frames": 26,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 3,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured — dragging limp",
+      "category": "state",
+      "frames": 90,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "sig1",
+      "label": "Mirror Step — gaze into the glass",
+      "category": "signature",
+      "frames": 60,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "sig2",
+      "label": "Relentless Pursuit — skittering glide",
+      "category": "signature",
+      "frames": 10,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 5,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "sig3",
+      "label": "Hush — the silence curse",
+      "category": "signature",
+      "frames": 90,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — \"Am I pretty?\"",
+      "category": "state",
+      "frames": 60,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — shuddering collapse",
+      "category": "state",
+      "frames": 52,
+      "loop": false,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "neutral",
+      "label": "Neutral"
+    },
+    {
+      "id": "angry",
+      "label": "Angry"
+    },
+    {
+      "id": "fearful",
+      "label": "Fearful"
+    },
+    {
+      "id": "confident",
+      "label": "Confident"
+    },
+    {
+      "id": "surprised",
+      "label": "Surprised"
+    },
+    {
+      "id": "exhausted",
+      "label": "Exhausted"
+    },
+    {
+      "id": "injured",
+      "label": "Injured"
+    },
+    {
+      "id": "special",
+      "label": "\"Am I pretty?\" — mask drops"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mirror-step",
+      "name": "Reflection Step",
+      "nameVi": "Bước qua gương",
+      "loreStatus": "proposed",
+      "clip": "sig1",
+      "frames": 60,
+      "summary": "She steps into any reflective surface and exits from another, shedding glass shards."
+    },
+    {
+      "id": "relentless-pursuit",
+      "name": "Relentless Pursuit",
+      "nameVi": "Truy đuổi không ngừng",
+      "loreStatus": "proposed",
+      "clip": "sig2",
+      "frames": 72,
+      "summary": "She never seems to run, yet the distance is always shorter. Crimson afterimages mark where she was."
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "nameVi": "Lời nguyền câm lặng",
+      "loreStatus": "proposed",
+      "clip": "sig3",
+      "frames": 90,
+      "summary": "An expanding dome of stitched silence swallows speech, footsteps and screams."
+    }
+  ],
+  "weaponStates": [
+    "drawn",
+    "sheathed",
+    "none"
+  ],
+  "fps": 30,
+  "provenance": "Generated entirely from source code (procedural 2.5D rig + SVG). No AI imagery, downloaded art or recorded animation.",
+  "rights": "original-code-generated; owner approval pending"
+}

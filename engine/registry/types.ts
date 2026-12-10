@@ -24,6 +24,7 @@ export interface CharacterRecord {
   powers: string[];
   limits: string[];
   visual: CharacterVisual;
+  proposedVisual?: Partial<CharacterVisual> & { approved: false; status: string };
   notes: string;
 }
 export interface Appearance {

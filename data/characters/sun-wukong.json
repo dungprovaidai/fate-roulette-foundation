@@ -1,0 +1,44 @@
+{
+  "id": "sun-wukong",
+  "name": "Sun Wukong",
+  "nameVi": "Tôn Ngộ Không",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Journey to the West — original design interpretation",
+  "loreStatus": "proposed",
+  "powers": [
+    "Staff Expansion",
+    "Somersault Cloud",
+    "Magic Clones"
+  ],
+  "limits": [
+    "Clones vanish if struck",
+    "Mischief can distract him from protecting others",
+    "Giant staff is slow to recover"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/sun-wukong/v001/portrait.png",
+    "designSheet": "assets/characters/sun-wukong/v001/design-sheet.png",
+    "rig": "engine/characters/mythic-beasts/sun-wukong/v001/",
+    "voice": null,
+    "description": "Agile golden monkey warrior in lamellar armour, trailing scarves, plumed circlet, transforming Ruyi staff.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

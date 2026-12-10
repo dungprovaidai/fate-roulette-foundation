@@ -1,0 +1,310 @@
+{
+  "id": "blind-hunter",
+  "version": "v001",
+  "name": "The Blind Hunter",
+  "nameVi": "Thợ săn mù",
+  "role": "protector",
+  "status": "proposed",
+  "approved": false,
+  "appearances": [],
+  "portrait": "assets/characters/blind-hunter/v001/portrait.png",
+  "designSheet": "assets/characters/blind-hunter/v001/design-sheet.png",
+  "rig": "engine/characters/folklore/blind-hunter/v001/index.ts",
+  "renderer": "engine/characters/folklore/core/CharacterView.tsx",
+  "height": 314,
+  "palette": [
+    "#2c2f3d",
+    "#17171f",
+    "#c99f82",
+    "#4d2a32",
+    "#c3cad6",
+    "#8a1c2c"
+  ],
+  "tagline": "He hears the lie before it is spoken.",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — hand on hilt, listening",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "ambient",
+      "label": "Ambient — head cock & bell sway",
+      "category": "idle",
+      "frames": 170,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — quiet heel-to-toe",
+      "category": "locomotion",
+      "frames": 44,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 22,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run — low, balanced sprint",
+      "category": "locomotion",
+      "frames": 26,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 13,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn — compact pivot",
+      "category": "locomotion",
+      "frames": 30,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — drop into stance",
+      "category": "idle",
+      "frames": 24,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — drawn, centre guard",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "attack1",
+      "label": "Draw-cut — iai",
+      "category": "combat",
+      "frames": 40,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 15,
+          "kind": "strike",
+          "sock": "edgeMid"
+        },
+        {
+          "f": 11,
+          "kind": "release"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Thrust — economical tsuki",
+      "category": "combat",
+      "frames": 38,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 15,
+          "kind": "strike",
+          "sock": "tip"
+        }
+      ]
+    },
+    {
+      "id": "attack3",
+      "label": "Overhead cleave — two-handed",
+      "category": "combat",
+      "frames": 58,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 28,
+          "kind": "impact",
+          "sock": "tip"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — minimal sidestep",
+      "category": "combat",
+      "frames": 30,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 12,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "defend",
+      "label": "Guard — vertical parry stance",
+      "category": "combat",
+      "frames": 50,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit — absorbed recoil",
+      "category": "reaction",
+      "frames": 24,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 3,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured — guarded limp",
+      "category": "state",
+      "frames": 90,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "sig1",
+      "label": "Echolocation — listening pulse",
+      "category": "signature",
+      "frames": 72,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "sig2",
+      "label": "Precision counter — parry & riposte",
+      "category": "signature",
+      "frames": 50,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 18,
+          "kind": "impact",
+          "sock": "edgeMid"
+        },
+        {
+          "f": 27,
+          "kind": "strike",
+          "sock": "tip"
+        }
+      ]
+    },
+    {
+      "id": "sig3",
+      "label": "Ground Sense — blade planted, palm down",
+      "category": "signature",
+      "frames": 70,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — sheathe and breathe",
+      "category": "state",
+      "frames": 60,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — kneeling, bells silenced",
+      "category": "state",
+      "frames": 60,
+      "loop": false,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "neutral",
+      "label": "Neutral — stoic"
+    },
+    {
+      "id": "angry",
+      "label": "Angry"
+    },
+    {
+      "id": "fearful",
+      "label": "Fearful"
+    },
+    {
+      "id": "confident",
+      "label": "Confident"
+    },
+    {
+      "id": "surprised",
+      "label": "Surprised"
+    },
+    {
+      "id": "exhausted",
+      "label": "Exhausted"
+    },
+    {
+      "id": "injured",
+      "label": "Injured"
+    },
+    {
+      "id": "special",
+      "label": "Listening — head tilted, lips parted"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "echolocation",
+      "name": "Echolocation",
+      "nameVi": "Định vị bằng âm thanh",
+      "loreStatus": "proposed",
+      "clip": "sig1",
+      "frames": 72,
+      "summary": "A chime from his bells; the returning echoes sketch the world in cold turquoise contours."
+    },
+    {
+      "id": "precision-counter",
+      "name": "Precision Counter",
+      "nameVi": "Phản đòn chính xác",
+      "loreStatus": "proposed",
+      "clip": "sig2",
+      "frames": 50,
+      "summary": "He lets the strike land on the blade, then answers in one clean line."
+    },
+    {
+      "id": "ground-sense",
+      "name": "Ground Vibration Sense",
+      "nameVi": "Cảm nhận chấn động",
+      "loreStatus": "proposed",
+      "clip": "sig3",
+      "frames": 70,
+      "summary": "Blade planted, palm flat: every footstep within the block draws a pulse back through the earth."
+    }
+  ],
+  "weaponStates": [
+    "sheathed",
+    "drawn",
+    "none"
+  ],
+  "fps": 30,
+  "provenance": "Generated entirely from source code (procedural 2.5D rig + SVG). No AI imagery, downloaded art or recorded animation.",
+  "rights": "original-code-generated; owner approval pending"
+}

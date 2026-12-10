@@ -16,6 +16,48 @@
   },
   "characters": [
     {
+      "id": "ancient-jiangshi",
+      "name": "Ancient Jiangshi",
+      "nameVi": "Cương thi cổ đại",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Chinese folklore",
+      "loreStatus": "proposed",
+      "powers": [
+        "Supernatural Leap",
+        "Life-energy Absorption",
+        "Cursed Undead Summoning"
+      ],
+      "limits": [
+        "Proposed lore; bound by story-specific rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/ancient-jiangshi/v001/portrait.png",
+        "designSheet": "assets/characters/ancient-jiangshi/v001/design-sheet.png",
+        "rig": "engine/characters/undead-hunters/characters/ancient-jiangshi/v001",
+        "voice": null,
+        "description": "Procedural code-built Ancient Jiangshi (hunter); awaiting owner approval.",
+        "rights": "original-code-generated",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
       "id": "blind-hunter",
       "name": "Thợ săn mù",
       "nameVi": "Thợ săn mù",
@@ -42,7 +84,125 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/blind-hunter/v001/portrait.png",
+        "designSheet": "assets/characters/blind-hunter/v001/design-sheet.png",
+        "rig": "engine/characters/folklore/blind-hunter/v001/index.ts",
+        "voice": null,
+        "description": "He hears the lie before it is spoken. Disciplined, economical. Charcoal travelling coat over black tunic, wide crimson-brown sash, bound leather bracers and shin wraps, silk blindfold with silver stitching, silver blade with three bells on the pommel.",
+        "rights": "original-code-generated; owner approval pending",
+        "approved": false,
+        "status": "proposed-unapproved",
+        "proposedPowers": [
+          "Heightened hearing",
+          "Echolocation (proposed)",
+          "Precision counterattack (proposed)",
+          "Ground vibration perception (proposed)"
+        ]
+      }
+    },
+    {
+      "id": "boogeyman",
+      "name": "The Boogeyman",
+      "nameVi": "Ông Ba Bị",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Vietnamese folklore, Ông Ba Bị (original design)",
+      "loreStatus": "proposed",
+      "powers": [
+        "Shadow Movement — Shadow Step",
+        "Supernatural Capture — The Hungry Sack",
+        "Nightmare Manifestation"
+      ],
+      "limits": [
+        "The sack must be opened to capture",
+        "Shadow Step needs unlit ground"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/boogeyman/v001/portrait.png",
+        "designSheet": "assets/characters/boogeyman/v001/design-sheet.png",
+        "rig": "engine/characters/ocean-nightmares/characters/boogeyman/index.ts",
+        "voice": null,
+        "description": "Impossibly tall stooped shape under a torn conical hat, shredded coat hem, spider-long arms and a sack bigger than its torso.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "chronomancer",
+      "name": "Chronomancer",
+      "nameVi": "Pháp sư thời gian",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original concept",
+      "loreStatus": "proposed",
+      "powers": [
+        "Time manipulation"
+      ],
+      "limits": [
+        "Bound by story-specific supernatural rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Proposed Batch 02 candidate; no confirmed appearance or approved design.",
+      "proposedAbilities": [
+        {
+          "id": "time-freeze",
+          "name": "Localized Time Freeze",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "rewind-illusion",
+          "name": "Rewind Illusion",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "temporal-acceleration",
+          "name": "Temporal Acceleration",
+          "loreStatus": "proposed"
+        }
+      ],
+      "proposedVisual": {
+        "version": 1,
+        "status": "proposed-unapproved",
+        "portrait": "assets/characters/chronomancer/v001/portrait.png",
+        "designSheet": "assets/characters/chronomancer/v001/design-sheet.png",
+        "rig": "assets/characters/chronomancer/v001/rig.ts",
+        "package": "assets/characters/chronomancer/v001/index.ts",
+        "metadata": "assets/characters/chronomancer/v001/metadata.json",
+        "rights": "original-procedural-code-only",
+        "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+        "approved": false
+      }
     },
     {
       "id": "cu-chulainn",
@@ -71,7 +231,95 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "status": "proposed-unapproved",
+        "portrait": "assets/characters/cu-chulainn/v001/portrait.png",
+        "designSheet": "assets/characters/cu-chulainn/v001/design-sheet.png",
+        "rig": "assets/characters/cu-chulainn/v001/rig.ts",
+        "package": "assets/characters/cu-chulainn/v001/index.ts",
+        "metadata": "assets/characters/cu-chulainn/v001/metadata.json",
+        "rights": "original-procedural-code-only",
+        "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+        "approved": false,
+        "proposedPowers": [
+          {
+            "id": "precision-spear",
+            "name": "Precision Spear Combat",
+            "loreStatus": "proposed"
+          },
+          {
+            "id": "gae-bolg-strike",
+            "name": "Gáe Bolg — Barbed Strike",
+            "loreStatus": "proposed"
+          },
+          {
+            "id": "battle-frenzy",
+            "name": "Battle Frenzy (Ríastrad)",
+            "loreStatus": "proposed"
+          }
+        ]
+      },
+      "proposedAbilities": [
+        {
+          "id": "precision-spear",
+          "name": "Precision Spear Combat",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "gae-bolg-strike",
+          "name": "Gáe Bolg — Barbed Strike",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "battle-frenzy",
+          "name": "Battle Frenzy (Ríastrad)",
+          "loreStatus": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "nameVi": "Dracula",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Gothic horror",
+      "loreStatus": "proposed",
+      "powers": [
+        "Bat Swarm Transformation",
+        "Blood Magic",
+        "Mist Movement"
+      ],
+      "limits": [
+        "Proposed lore; bound by story-specific rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/dracula/v001/portrait.png",
+        "designSheet": "assets/characters/dracula/v001/design-sheet.png",
+        "rig": "engine/characters/undead-hunters/characters/dracula/v001",
+        "voice": null,
+        "description": "Procedural code-built Dracula (hunter); awaiting owner approval.",
+        "rights": "original-code-generated",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
     },
     {
       "id": "dullahan",
@@ -100,7 +348,101 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "status": "proposed-unapproved",
+        "portrait": "assets/characters/dullahan/v001/portrait.png",
+        "designSheet": "assets/characters/dullahan/v001/design-sheet.png",
+        "rig": "assets/characters/dullahan/v001/rig.ts",
+        "package": "assets/characters/dullahan/v001/index.ts",
+        "metadata": "assets/characters/dullahan/v001/metadata.json",
+        "rights": "original-procedural-code-only",
+        "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+        "approved": false,
+        "proposedPowers": [
+          {
+            "id": "spectral-charge",
+            "name": "Spectral Charge",
+            "loreStatus": "proposed"
+          },
+          {
+            "id": "cursed-gaze",
+            "name": "Cursed Gaze",
+            "loreStatus": "proposed"
+          },
+          {
+            "id": "ghost-cavalry",
+            "name": "Ghost Cavalry Summoning",
+            "loreStatus": "proposed"
+          }
+        ]
+      },
+      "proposedAbilities": [
+        {
+          "id": "spectral-charge",
+          "name": "Spectral Charge",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "cursed-gaze",
+          "name": "Cursed Gaze",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "ghost-cavalry",
+          "name": "Ghost Cavalry Summoning",
+          "loreStatus": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "grim-reaper",
+      "name": "The Grim Reaper",
+      "nameVi": "Thần Chết",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Folklore / original interpretation",
+      "loreStatus": "proposed",
+      "powers": [
+        "Soul extraction",
+        "Spectral movement",
+        "Death mark"
+      ],
+      "limits": [
+        "Cannot harm what has not been marked or touched by the scythe",
+        "Spectral movement leaves afterimages that reveal his path"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "New batch-05 candidate; proposed lore, no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "approved": false,
+        "portrait": "assets/characters/grim-reaper/v001/portrait.png",
+        "designSheet": "assets/characters/grim-reaper/v001/design-sheet.png",
+        "rig": "engine/characters/death-thunder/characters/grim-reaper/",
+        "description": "Tall hovering skeletal death in layered torn violet-black robes, bone pauldron spikes, ember-eyed skull under a deep hood, belt hourglass and an ornate runed soul-scythe.",
+        "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+        "proposedPowers": [
+          "Soul extraction",
+          "Spectral movement",
+          "Death mark"
+        ],
+        "loreStatus": "proposed",
+        "status": "proposed-unapproved"
+      }
     },
     {
       "id": "jormungandr",
@@ -129,7 +471,67 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "approved": false,
+        "portrait": "assets/characters/jormungandr/v001/portrait.png",
+        "designSheet": "assets/characters/jormungandr/v001/design-sheet.png",
+        "rig": "engine/characters/death-thunder/characters/jormungandr/",
+        "description": "Colossal tide-wyrm with deep sea-green scales, bronze rune bands, ivory belly plates, horned crowned skull, flared frill, venom fangs and glowing toxic eyes.",
+        "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+        "proposedPowers": [
+          "Giant serpent",
+          "Oceanic eruption",
+          "Venom storm",
+          "Gigantic constriction"
+        ],
+        "loreStatus": "proposed",
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "nameVi": "Thủy quái Kraken",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Scandinavian maritime folklore (original design)",
+      "loreStatus": "proposed",
+      "powers": [
+        "Tentacle Assault",
+        "Whirlpool Creation — Maelstrom",
+        "Ink Cloud — Abyssal Veil"
+      ],
+      "limits": [
+        "Colossal scale limits movement in confined or shallow spaces",
+        "Must stay near deep water to use Maelstrom"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/kraken/v001/portrait.png",
+        "designSheet": "assets/characters/kraken/v001/design-sheet.png",
+        "rig": "engine/characters/ocean-nightmares/characters/kraken/index.ts",
+        "voice": null,
+        "description": "Bullet-shaped mantle with side fins towering over two huge amber eyes and a ring of eight coiling, sucker-lined arms.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
     },
     {
       "id": "kuchisake-onna",
@@ -158,7 +560,23 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/kuchisake-onna/v001/portrait.png",
+        "designSheet": "assets/characters/kuchisake-onna/v001/design-sheet.png",
+        "rig": "engine/characters/folklore/kuchisake-onna/v001/index.ts",
+        "voice": null,
+        "description": "Am I pretty? Tall, still and elegant. Aged cotton mask with cursed stitching, gray-beige double-breasted coat, floor-length hair, oversized antique brass-and-steel scissors with red silk cord. Calm until she is not.",
+        "rights": "original-code-generated; owner approval pending",
+        "approved": false,
+        "status": "proposed-unapproved",
+        "proposedPowers": [
+          "Psychological pursuit",
+          "Reflection teleportation (proposed)",
+          "Silence curse (proposed)"
+        ]
+      }
     },
     {
       "id": "ma-da",
@@ -187,7 +605,303 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/ma-da/v001/portrait.png",
+        "designSheet": "assets/characters/ma-da/v001/design-sheet.png",
+        "rig": "engine/characters/folklore/ma-da/v001/index.ts",
+        "voice": null,
+        "description": "The river keeps what it takes. Pale blue-gray drowned woman, hunched and long-limbed. Waterlogged black hair that floats, torn grey-green rags, seaweed, hollow eyes with pinpoint pupils. Carries a rotten drowning line with a rusted hook. Specialised rig: spine undulation, water-plane cut, float channel.",
+        "rights": "original-code-generated; owner approval pending",
+        "approved": false,
+        "status": "proposed-unapproved",
+        "proposedPowers": [
+          "Water-bound haunting",
+          "Underwater emergence (proposed)",
+          "Spectral water hands (proposed)",
+          "Drowning illusions (proposed)"
+        ]
+      }
+    },
+    {
+      "id": "medusa",
+      "name": "Medusa",
+      "nameVi": "Nữ yêu rắn Medusa",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Greek mythology — original interpretation",
+      "loreStatus": "proposed",
+      "powers": [
+        "Petrifying Gaze",
+        "Serpent Strike",
+        "Stone Curse"
+      ],
+      "limits": [
+        "Gaze needs line of sight",
+        "Reflections and averted eyes block the gaze",
+        "Slow to reposition on land"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/medusa/v001/portrait.png",
+        "designSheet": "assets/characters/medusa/v001/design-sheet.png",
+        "rig": "engine/characters/mythic-beasts/medusa/v001/",
+        "voice": null,
+        "description": "Gorgon sorceress on an emerald serpent tail, 13 independent hair snakes, gold-and-lapis garments, bronze harpe.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "mirror-demon",
+      "name": "Mirror Demon",
+      "nameVi": "Quỷ gương",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original concept",
+      "loreStatus": "proposed",
+      "powers": [
+        "Reflection and shattering"
+      ],
+      "limits": [
+        "Bound by story-specific supernatural rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Proposed Batch 02 candidate; no confirmed appearance or approved design.",
+      "proposedAbilities": [
+        {
+          "id": "reflection-cloning",
+          "name": "Reflection Cloning",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "mirror-imprisonment",
+          "name": "Mirror Imprisonment",
+          "loreStatus": "proposed"
+        },
+        {
+          "id": "body-fragmentation",
+          "name": "Body Fragmentation",
+          "loreStatus": "proposed"
+        }
+      ],
+      "proposedVisual": {
+        "version": 1,
+        "status": "proposed-unapproved",
+        "portrait": "assets/characters/mirror-demon/v001/portrait.png",
+        "designSheet": "assets/characters/mirror-demon/v001/design-sheet.png",
+        "rig": "assets/characters/mirror-demon/v001/rig.ts",
+        "package": "assets/characters/mirror-demon/v001/index.ts",
+        "metadata": "assets/characters/mirror-demon/v001/metadata.json",
+        "rights": "original-procedural-code-only",
+        "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+        "approved": false
+      }
+    },
+    {
+      "id": "nezha",
+      "name": "Nezha",
+      "nameVi": "Na Tra",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Chinese mythology (original interpretation)",
+      "loreStatus": "proposed",
+      "powers": [
+        "Fire-wheel Movement",
+        "Divine Spear Strikes",
+        "Celestial Ribbon Control"
+      ],
+      "limits": [
+        "Proposed lore; bound by story-specific rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/nezha/v001/portrait.png",
+        "designSheet": "assets/characters/nezha/v001/design-sheet.png",
+        "rig": "engine/characters/undead-hunters/characters/nezha/v001",
+        "voice": null,
+        "description": "Procedural code-built Nezha (protector); awaiting owner approval.",
+        "rights": "original-code-generated",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "nine-lived-black-cat",
+      "name": "Nine-Lived Black Cat",
+      "nameVi": "Mèo đen chín mạng",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Folklore / original interpretation",
+      "loreStatus": "proposed",
+      "powers": [
+        "Life sacrifice",
+        "Protective teleportation",
+        "Supernatural luck"
+      ],
+      "limits": [
+        "Every life spent is gone until restored by the story",
+        "Teleportation only reaches a threatened ally"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "New batch-05 candidate; proposed lore, no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "approved": false,
+        "portrait": "assets/characters/nine-lived-black-cat/v001/portrait.png",
+        "designSheet": "assets/characters/nine-lived-black-cat/v001/design-sheet.png",
+        "rig": "engine/characters/death-thunder/characters/nine-lived-black-cat/",
+        "description": "Sleek stylized black cat with luminous amber slit-pupil eyes, silver moon-charm collar and nine floating spectral life flames.",
+        "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+        "proposedPowers": [
+          "Life sacrifice",
+          "Protective teleportation",
+          "Supernatural luck"
+        ],
+        "loreStatus": "proposed",
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidon",
+      "nameVi": "Hải thần Poseidon",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Greek mythology (original interpretation)",
+      "loreStatus": "proposed",
+      "powers": [
+        "Water Manipulation — Tide Command",
+        "Tidal Barrier",
+        "Oceanic Spear Strike — Leviathan Lance"
+      ],
+      "limits": [
+        "Tidal Barrier needs a nearby water source",
+        "Protecting bystanders limits offensive options"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/poseidon/v001/portrait.png",
+        "designSheet": "assets/characters/poseidon/v001/design-sheet.png",
+        "rig": "engine/characters/ocean-nightmares/characters/poseidon/index.ts",
+        "voice": null,
+        "description": "Broad-shouldered titan with a spiked coral crown, shell pauldrons, long tide-cloak and a tall three-pronged trident.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "sun-wukong",
+      "name": "Sun Wukong",
+      "nameVi": "Tôn Ngộ Không",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Journey to the West — original design interpretation",
+      "loreStatus": "proposed",
+      "powers": [
+        "Staff Expansion",
+        "Somersault Cloud",
+        "Magic Clones"
+      ],
+      "limits": [
+        "Clones vanish if struck",
+        "Mischief can distract him from protecting others",
+        "Giant staff is slow to recover"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/sun-wukong/v001/portrait.png",
+        "designSheet": "assets/characters/sun-wukong/v001/design-sheet.png",
+        "rig": "engine/characters/mythic-beasts/sun-wukong/v001/",
+        "voice": null,
+        "description": "Agile golden monkey warrior in lamellar armour, trailing scarves, plumed circlet, transforming Ruyi staff.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
     },
     {
       "id": "thay-phap",
@@ -216,7 +930,24 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/thay-phap/v001/portrait.png",
+        "designSheet": "assets/characters/thay-phap/v001/design-sheet.png",
+        "rig": "engine/characters/folklore/thay-phap/v001/index.ts",
+        "voice": null,
+        "description": "Where the ward is drawn, the dark stops. Composed middle-aged ritualist: black wrapped headcloth with vermilion band, indigo layered robe with gold hem, red-brown vest with bát-quái medallion, vermilion sash with hanging charms, prayer beads, cream trousers, and a carved peach-wood sword with bronze coins and a red tassel.",
+        "rights": "original-code-generated; owner approval pending",
+        "approved": false,
+        "status": "proposed-unapproved",
+        "proposedPowers": [
+          "Protective wards",
+          "Protective talismans (proposed)",
+          "Sealing formations (proposed)",
+          "Spiritual purification (proposed)"
+        ]
+      }
     },
     {
       "id": "thor",
@@ -245,7 +976,109 @@
         "description": "",
         "rights": "not-created"
       },
-      "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+      "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+      "proposedVisual": {
+        "version": 1,
+        "approved": false,
+        "portrait": "assets/characters/thor/v001/portrait.png",
+        "designSheet": "assets/characters/thor/v001/design-sheet.png",
+        "rig": "engine/characters/death-thunder/characters/thor/",
+        "description": "Original weathered red-bearded thunder god in riveted bronze-and-iron armour, wolf-fur mantle, storm-grey cloak, iron rune circlet and the rune-bound war-hammer Stormward. No winged helm, no red cape.",
+        "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+        "proposedPowers": [
+          "Thunder and hammer",
+          "Lightning strike",
+          "Hammer throw and recall",
+          "Thunder shockwave"
+        ],
+        "loreStatus": "proposed",
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "toy-general",
+      "name": "Toy General",
+      "nameVi": "Tướng Quân Đồ Chơi",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original character",
+      "loreStatus": "proposed",
+      "powers": [
+        "Toy Soldier Summoning — Muster the Legion",
+        "Coordinated Shield Formation",
+        "Mechanical Charge"
+      ],
+      "limits": [
+        "Clockwork spring must be wound — he winds down when injured",
+        "Miniature scale limits reach and strength"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/toy-general/v001/portrait.png",
+        "designSheet": "assets/characters/toy-general/v001/design-sheet.png",
+        "rig": "engine/characters/ocean-nightmares/characters/toy-general/index.ts",
+        "voice": null,
+        "description": "Big-headed clockwork commander: tall plumed shako, broad gold epaulettes, wind-up key, long straight saber.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "van-helsing",
+      "name": "Van Helsing",
+      "nameVi": "Van Helsing",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Gothic horror",
+      "loreStatus": "proposed",
+      "powers": [
+        "Consecrated Projectiles",
+        "Anti-Vampire Wards",
+        "Tactical Weapon Switching"
+      ],
+      "limits": [
+        "Proposed lore; bound by story-specific rules"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/van-helsing/v001/portrait.png",
+        "designSheet": "assets/characters/van-helsing/v001/design-sheet.png",
+        "rig": "engine/characters/undead-hunters/characters/van-helsing/v001",
+        "voice": null,
+        "description": "Procedural code-built Van Helsing (protector); awaiting owner approval.",
+        "rights": "original-code-generated",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
     },
     {
       "id": "viewer",
@@ -275,6 +1108,94 @@
         "rights": "not-created"
       },
       "notes": "Not eligible for hunter or protector wheels. Register alternate outfits as assets, not new identities unless explicitly required."
+    },
+    {
+      "id": "wendigo",
+      "name": "Wendigo",
+      "nameVi": "Quỷ đói băng giá",
+      "aliases": [],
+      "roles": [
+        "hunter"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "Original fantasy wilderness hunger-spirit (respectful, non-ceremonial interpretation)",
+      "loreStatus": "proposed",
+      "powers": [
+        "Predatory Pursuit",
+        "Frost Camouflage",
+        "Freezing Aura"
+      ],
+      "limits": [
+        "Camouflage breaks when it attacks",
+        "Warmth and fire drive back the freezing aura",
+        "Slow and wary while stalking"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/wendigo/v001/portrait.png",
+        "designSheet": "assets/characters/wendigo/v001/design-sheet.png",
+        "rig": "engine/characters/mythic-beasts/wendigo/v001/",
+        "voice": null,
+        "description": "Emaciated 3.3 m winter stalker: ash-blue skin over ribs, frost crystals, antlered elk-skull face, hollow glowing eyes, bone glaive.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
+    },
+    {
+      "id": "werewolf",
+      "name": "Werewolf",
+      "nameVi": "Người sói bạc",
+      "aliases": [],
+      "roles": [
+        "protector"
+      ],
+      "status": "concept",
+      "weight": 1,
+      "origin": "European folklore — original design",
+      "loreStatus": "proposed",
+      "powers": [
+        "Rapid Regeneration",
+        "Claw Assault",
+        "Protective Transformation"
+      ],
+      "limits": [
+        "Regeneration needs stillness",
+        "Guardian form roots him in place",
+        "Silver wounds heal slowly"
+      ],
+      "visual": {
+        "version": 0,
+        "portrait": null,
+        "designSheet": null,
+        "rig": null,
+        "voice": null,
+        "description": "Recurring viewer avatar; appearance not approved yet.",
+        "rights": "not-created"
+      },
+      "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+      "proposedVisual": {
+        "version": 1,
+        "portrait": "assets/characters/werewolf/v001/portrait.png",
+        "designSheet": "assets/characters/werewolf/v001/design-sheet.png",
+        "rig": "engine/characters/mythic-beasts/werewolf/v001/",
+        "voice": null,
+        "description": "Silver-gray muscular lycan with digitigrade legs, expressive muzzle, ruffed mane, moonsilver chain; bipedal and quadrupedal gaits.",
+        "rights": "original-procedural-code",
+        "approved": false,
+        "status": "proposed-unapproved"
+      }
     }
   ],
   "episodes": [],

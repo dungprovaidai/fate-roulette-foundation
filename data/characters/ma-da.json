@@ -25,5 +25,22 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/ma-da/v001/portrait.png",
+    "designSheet": "assets/characters/ma-da/v001/design-sheet.png",
+    "rig": "engine/characters/folklore/ma-da/v001/index.ts",
+    "voice": null,
+    "description": "The river keeps what it takes. Pale blue-gray drowned woman, hunched and long-limbed. Waterlogged black hair that floats, torn grey-green rags, seaweed, hollow eyes with pinpoint pupils. Carries a rotten drowning line with a rusted hook. Specialised rig: spine undulation, water-plane cut, float channel.",
+    "rights": "original-code-generated; owner approval pending",
+    "approved": false,
+    "status": "proposed-unapproved",
+    "proposedPowers": [
+      "Water-bound haunting",
+      "Underwater emergence (proposed)",
+      "Spectral water hands (proposed)",
+      "Drowning illusions (proposed)"
+    ]
+  }
 }

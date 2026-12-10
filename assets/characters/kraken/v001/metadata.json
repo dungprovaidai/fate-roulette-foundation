@@ -1,0 +1,382 @@
+{
+  "id": "kraken",
+  "version": "v001",
+  "status": "proposed-unapproved",
+  "heightM": 24,
+  "unitsHeight": 830,
+  "weapon": {
+    "id": "tentacles",
+    "label": "Eight tentacles (innate)",
+    "stowedLabel": "Coiled at rest"
+  },
+  "palette": [
+    {
+      "name": "Mantle plum",
+      "hex": "#6a2c56"
+    },
+    {
+      "name": "Head rose",
+      "hex": "#85405f"
+    },
+    {
+      "name": "Sucker flesh",
+      "hex": "#e6b8aa"
+    },
+    {
+      "name": "Eye amber",
+      "hex": "#ffcf55"
+    },
+    {
+      "name": "Biolume",
+      "hex": "#5ff2e0"
+    },
+    {
+      "name": "Horn",
+      "hex": "#2a1420"
+    }
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — slow tentacle writhe",
+      "category": "idle",
+      "frames": 180,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — siphon pulse",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "crawl",
+      "label": "Crawl — alternating tentacle gait",
+      "category": "locomotion",
+      "frames": 72,
+      "loop": true,
+      "contacts": {
+        "stepA": 0,
+        "stepB": 36
+      }
+    },
+    {
+      "id": "surge",
+      "label": "Surge — jet propulsion",
+      "category": "locomotion",
+      "frames": 40,
+      "loop": true,
+      "contacts": {
+        "pulse": 0
+      }
+    },
+    {
+      "id": "turn",
+      "label": "Turn — scuttling pivot",
+      "category": "locomotion",
+      "frames": 54,
+      "loop": false,
+      "contacts": {
+        "pivot": 20
+      }
+    },
+    {
+      "id": "alert",
+      "label": "Alert — rearing up",
+      "category": "idle",
+      "frames": 100,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "ready",
+      "label": "Ready — coiled to strike",
+      "category": "idle",
+      "frames": 110,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "lash",
+      "label": "Attack I — tentacle lash",
+      "category": "attack",
+      "frames": 48,
+      "loop": false,
+      "contacts": {
+        "anticipation": 12,
+        "contact": 22,
+        "release": 32
+      }
+    },
+    {
+      "id": "grab",
+      "label": "Attack II — pincer grab",
+      "category": "attack",
+      "frames": 56,
+      "loop": false,
+      "contacts": {
+        "anticipation": 14,
+        "contact": 26,
+        "release": 36
+      }
+    },
+    {
+      "id": "slam",
+      "label": "Attack III — crushing slam",
+      "category": "attack",
+      "frames": 80,
+      "loop": false,
+      "contacts": {
+        "anticipation": 26,
+        "contact": 40,
+        "release": 54
+      }
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — sink and jet back",
+      "category": "defense",
+      "frames": 40,
+      "loop": false,
+      "contacts": {
+        "launch": 8
+      }
+    },
+    {
+      "id": "defend",
+      "label": "Defense — tentacle cage",
+      "category": "defense",
+      "frames": 56,
+      "loop": false,
+      "contacts": {
+        "brace": 14,
+        "impact": 24
+      }
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — recoil flail",
+      "category": "reaction",
+      "frames": 34,
+      "loop": false,
+      "contacts": {
+        "impact": 4
+      }
+    },
+    {
+      "id": "injured",
+      "label": "Injured — sagging, trembling",
+      "category": "reaction",
+      "frames": 100,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "tentacle_assault",
+      "label": "Ability — Tentacle Assault",
+      "category": "ability",
+      "frames": 110,
+      "loop": false,
+      "contacts": {
+        "anticipation": 16,
+        "contact": 38,
+        "release": 76
+      }
+    },
+    {
+      "id": "whirlpool",
+      "label": "Ability — Maelstrom",
+      "category": "ability",
+      "frames": 120,
+      "loop": false,
+      "contacts": {
+        "anticipation": 24,
+        "contact": 40,
+        "release": 90
+      }
+    },
+    {
+      "id": "ink_jet",
+      "label": "Ability — Ink Cloud",
+      "category": "ability",
+      "frames": 90,
+      "loop": false,
+      "contacts": {
+        "anticipation": 20,
+        "contact": 34,
+        "release": 50
+      }
+    },
+    {
+      "id": "victory",
+      "label": "Victory — thundering roar",
+      "category": "emote",
+      "frames": 110,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — sinking into the deep",
+      "category": "emote",
+      "frames": 100,
+      "loop": false,
+      "contacts": {
+        "collapse": 40
+      }
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "hypnotic"
+  ],
+  "abilities": [
+    {
+      "id": "tentacle-assault",
+      "label": "Tentacle Assault",
+      "clip": "tentacle_assault",
+      "frames": 110,
+      "contact": 38,
+      "loreStatus": "proposed",
+      "params": {
+        "reach": 720
+      },
+      "description": "All eight arms rear back and lash forward one after another, each blow slamming a shockwave into the water."
+    },
+    {
+      "id": "maelstrom",
+      "label": "Whirlpool Creation — Maelstrom",
+      "clip": "whirlpool",
+      "frames": 120,
+      "contact": 40,
+      "loreStatus": "proposed",
+      "params": {
+        "radius": 640
+      },
+      "description": "The Kraken spins its arms in a colossal circle, dragging the sea into a roaring whirlpool around it."
+    },
+    {
+      "id": "ink-cloud",
+      "label": "Ink Cloud — Abyssal Veil",
+      "clip": "ink_jet",
+      "frames": 90,
+      "contact": 34,
+      "loreStatus": "proposed",
+      "params": {
+        "radius": 420
+      },
+      "description": "The mantle squeezes shut and jets backward, venting a billowing bioluminescent-flecked cloud of ink."
+    }
+  ],
+  "sockets": [
+    {
+      "id": "mantle-top",
+      "kind": "effect"
+    },
+    {
+      "id": "eye-r",
+      "kind": "face"
+    },
+    {
+      "id": "beak",
+      "kind": "effect"
+    },
+    {
+      "id": "funnel",
+      "kind": "effect"
+    },
+    {
+      "id": "tip-0",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-0",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-1",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-1",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-2",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-2",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-3",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-3",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-4",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-4",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-5",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-5",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-6",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-6",
+      "kind": "ground"
+    },
+    {
+      "id": "tip-7",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "ground-7",
+      "kind": "ground"
+    }
+  ],
+  "cams": {
+    "full": {
+      "cx": 0,
+      "cy": -330,
+      "h": 1240
+    },
+    "face": {
+      "cx": 0,
+      "cy": -300,
+      "h": 380
+    },
+    "portrait": {
+      "cx": 0,
+      "cy": -380,
+      "h": 920
+    }
+  },
+  "source": "engine/characters/ocean-nightmares/characters/kraken/index.ts",
+  "provenance": "Generated entirely by procedural TypeScript/SVG code. No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

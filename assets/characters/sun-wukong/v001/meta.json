@@ -1,0 +1,300 @@
+{
+  "id": "sun-wukong",
+  "name": "Sun Wukong",
+  "nameVi": "Tôn Ngộ Không",
+  "role": "protector",
+  "version": 1,
+  "origin": "Journey to the West (Chinese literature) — original design interpretation",
+  "archetype": "Golden Monkey King",
+  "heightPx": 178,
+  "rigType": "primate biped: long arms, prehensile-style tail chain, scarf/plume ribbon chains, 2-hand staff grip IK, scalable weapon",
+  "description": "Agile golden-furred monkey warrior in lamellar gold-and-crimson armour with trailing scarves, a winged circlet with two flowing plumes, a mischievous peach face and the transforming Ruyi staff.",
+  "loreStatus": "proposed",
+  "notes": [
+    "Abilities are proposed lore pending owner approval.",
+    "Original stylisation of a public-domain literary figure; not derived from any film, game or commercial adaptation."
+  ],
+  "assetVersion": "v001",
+  "status": "concept",
+  "rig": "engine/characters/mythic-beasts/sun-wukong/v001/",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — restless monkey bounce",
+      "group": "ambient",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — alert fidget",
+      "group": "ambient",
+      "frames": 70,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — springy swagger",
+      "group": "locomotion",
+      "frames": 40,
+      "loop": true,
+      "groundSpeed": 1.85,
+      "contacts": []
+    },
+    {
+      "id": "run",
+      "label": "Run — loping bound",
+      "group": "locomotion",
+      "frames": 24,
+      "loop": true,
+      "groundSpeed": 8.3,
+      "contacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — hop pivot",
+      "group": "locomotion",
+      "frames": 30,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — brow-shaded scan",
+      "group": "ambient",
+      "frames": 64,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — two-hand staff guard",
+      "group": "combat",
+      "frames": 60,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack_thrust",
+      "label": "Basic attack — piercing thrust",
+      "group": "combat",
+      "frames": 38,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 13,
+          "type": "weapon",
+          "socket": "weapon_tip"
+        }
+      ]
+    },
+    {
+      "id": "attack_sweep",
+      "label": "Secondary attack — whirling staff sweep",
+      "group": "combat",
+      "frames": 46,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 18,
+          "type": "weapon",
+          "socket": "weapon_mid"
+        }
+      ]
+    },
+    {
+      "id": "attack_heavy",
+      "label": "Heavy attack — leaping giant-staff slam",
+      "group": "combat",
+      "frames": 64,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 34,
+          "type": "weapon",
+          "socket": "weapon_tip",
+          "note": "expanded staff impact"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — backflip",
+      "group": "combat",
+      "frames": 36,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Defense — spinning staff shield",
+      "group": "combat",
+      "frames": 24,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — tumbling recoil",
+      "group": "reaction",
+      "frames": 28,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "injured",
+      "label": "Injured — wary limp",
+      "group": "reaction",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "retreat",
+      "label": "Retreat — backward hops",
+      "group": "locomotion",
+      "frames": 36,
+      "loop": true,
+      "groundSpeed": -2,
+      "contacts": []
+    },
+    {
+      "id": "ability_expand",
+      "label": "Ability — staff expansion",
+      "group": "ability",
+      "frames": 100,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_cloud",
+      "label": "Ability — somersault cloud ride",
+      "group": "ability",
+      "frames": 110,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_clones",
+      "label": "Ability — hair-plucking clones",
+      "group": "ability",
+      "frames": 110,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — staff-twirl triumph",
+      "group": "emote",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — slump with sulk",
+      "group": "reaction",
+      "frames": 80,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "mischief"
+  ],
+  "abilities": [
+    {
+      "id": "staff-expansion",
+      "label": "Staff Expansion",
+      "description": "The needle-fine staff grows to a towering golden-banded pillar; shockwave rings ripple along its length.",
+      "frames": 100,
+      "clip": "ability_expand",
+      "loreStatus": "proposed",
+      "params": {
+        "minScale": 0.18,
+        "maxScale": 3.4
+      }
+    },
+    {
+      "id": "cloud-movement",
+      "label": "Somersault Cloud",
+      "description": "A jade-tinged nimbus swells under his feet and carries him skyward at speed, trailing a wake of cloud puffs.",
+      "frames": 110,
+      "clip": "ability_cloud",
+      "loreStatus": "proposed",
+      "params": {
+        "speed": 1.8,
+        "height": 44
+      }
+    },
+    {
+      "id": "magic-clones",
+      "label": "Magic Clones",
+      "description": "He plucks a handful of hair, blows it into the air, and four identical Wukongs burst out of golden smoke, each a fraction of a beat behind the original.",
+      "frames": 110,
+      "clip": "ability_clones",
+      "loreStatus": "proposed",
+      "params": {
+        "clones": 4,
+        "delayFrames": 4
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "id": "ruyi-staff",
+      "label": "Ruyi transforming staff",
+      "length": 150
+    }
+  ],
+  "sockets": [
+    "root",
+    "head",
+    "chest",
+    "pelvis",
+    "hand_l",
+    "hand_r",
+    "weapon_grip",
+    "weapon_tip",
+    "ground_l",
+    "ground_r",
+    "fx_eyes",
+    "fx_mouth",
+    "fx_chest",
+    "fx_back"
+  ],
+  "assets": {
+    "portrait": "assets/characters/sun-wukong/v001/portrait.png",
+    "designSheet": "assets/characters/sun-wukong/v001/design-sheet.png",
+    "turnaround": "assets/characters/sun-wukong/v001/turnaround.png",
+    "expressions": "assets/characters/sun-wukong/v001/expressions/"
+  },
+  "provenance": "Generated entirely by source code (procedural SVG/TS). No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

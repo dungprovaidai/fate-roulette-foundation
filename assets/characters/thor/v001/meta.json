@@ -1,0 +1,8 @@
+{
+  "id": "thor",
+  "version": "v001",
+  "package": "engine/characters/death-thunder/characters/thor",
+  "entry": "engine/characters/death-thunder/characters/thor/index.ts",
+  "approved": false,
+  "appearedInEpisode": false
+}

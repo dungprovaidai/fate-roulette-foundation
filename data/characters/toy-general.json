@@ -1,0 +1,43 @@
+{
+  "id": "toy-general",
+  "name": "Toy General",
+  "nameVi": "Tướng Quân Đồ Chơi",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original character",
+  "loreStatus": "proposed",
+  "powers": [
+    "Toy Soldier Summoning — Muster the Legion",
+    "Coordinated Shield Formation",
+    "Mechanical Charge"
+  ],
+  "limits": [
+    "Clockwork spring must be wound — he winds down when injured",
+    "Miniature scale limits reach and strength"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/toy-general/v001/portrait.png",
+    "designSheet": "assets/characters/toy-general/v001/design-sheet.png",
+    "rig": "engine/characters/ocean-nightmares/characters/toy-general/index.ts",
+    "voice": null,
+    "description": "Big-headed clockwork commander: tall plumed shako, broad gold epaulettes, wind-up key, long straight saber.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

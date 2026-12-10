@@ -1,0 +1,394 @@
+{
+  "id": "nezha",
+  "name": "Nezha",
+  "role": "protector",
+  "version": "v001",
+  "status": "concept",
+  "approved": false,
+  "appeared": false,
+  "source": "engine/characters/undead-hunters/characters/nezha/v001",
+  "heightUnits": 152,
+  "unit": "cm-equivalent",
+  "portrait": "assets/characters/nezha/v001/portrait.png",
+  "designSheet": "assets/characters/nezha/v001/design-sheet.png",
+  "turnaround": "assets/characters/nezha/v001/turnaround.png",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle",
+      "durationSec": 4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient Breathing",
+      "durationSec": 3,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk",
+      "durationSec": 0.8,
+      "loop": true,
+      "rootSpeed": 107.75862068965517,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R heel strike"
+        },
+        {
+          "t": 0.4,
+          "kind": "foot",
+          "label": "L heel strike"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run / Pursuit",
+      "durationSec": 0.5,
+      "loop": true,
+      "rootSpeed": 611.7647058823529,
+      "contacts": [
+        {
+          "t": 0,
+          "kind": "foot",
+          "label": "R strike"
+        },
+        {
+          "t": 0.25,
+          "kind": "foot",
+          "label": "L strike"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn (pivot 360°)",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert",
+      "durationSec": 3.2,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready Stance",
+      "durationSec": 2.4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack",
+      "label": "Spear Thrust",
+      "durationSec": 1,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.38,
+          "kind": "hit",
+          "label": "spear thrust"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Fire-ring Cut",
+      "durationSec": 0.95,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.4,
+          "kind": "hit",
+          "label": "ring contact"
+        }
+      ]
+    },
+    {
+      "id": "heavy",
+      "label": "Wheel-spin Slam (heavy)",
+      "durationSec": 1.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1.05,
+          "kind": "hit",
+          "label": "spear slam"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Wheel Slip (dodge)",
+      "durationSec": 0.8,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Spear-spin Guard",
+      "durationSec": 1.5,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit Reaction",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.07,
+          "kind": "hit",
+          "label": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured (limp)",
+      "durationSec": 2.6,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "switch-weapon",
+      "label": "Weapon Switch (spear → fire ring)",
+      "durationSec": 1.5,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.66,
+          "kind": "draw",
+          "label": "weapon swap"
+        }
+      ]
+    },
+    {
+      "id": "fire-wheel",
+      "label": "Fire-wheel Movement",
+      "durationSec": 3.2,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.7,
+          "kind": "cast",
+          "label": "wheels ignite"
+        },
+        {
+          "t": 2.4,
+          "kind": "land",
+          "label": "brake"
+        }
+      ]
+    },
+    {
+      "id": "spear-strike",
+      "label": "Divine Spear Strikes",
+      "durationSec": 2.8,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.4,
+          "kind": "hit",
+          "label": "strike 1"
+        },
+        {
+          "t": 0.98,
+          "kind": "hit",
+          "label": "strike 2"
+        },
+        {
+          "t": 1.62,
+          "kind": "hit",
+          "label": "strike 3"
+        }
+      ]
+    },
+    {
+      "id": "ribbon-control",
+      "label": "Celestial Ribbon Control",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1,
+          "kind": "cast",
+          "label": "ribbons seized"
+        }
+      ]
+    },
+    {
+      "id": "victory",
+      "label": "Victory",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat (collapse)",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "signature"
+  ],
+  "weapons": {
+    "primary": {
+      "id": "celestial-spear",
+      "name": "Celestial Flame Spear",
+      "len": 146,
+      "foreGrip": 28,
+      "holster": {
+        "joint": "chest",
+        "offset": [
+          0,
+          -2,
+          -11
+        ],
+        "pitch": 0.95,
+        "yaw": 3.141592653589793,
+        "z": -4
+      },
+      "sockets": [
+        {
+          "name": "tip",
+          "dist": 146
+        },
+        {
+          "name": "blade-mid",
+          "dist": 118
+        },
+        {
+          "name": "butt",
+          "dist": -47
+        },
+        {
+          "name": "foregrip",
+          "dist": 28
+        }
+      ]
+    },
+    "secondary": {
+      "id": "fire-ring",
+      "name": "Wind-fire Ring",
+      "len": 30,
+      "holster": {
+        "joint": "pelvis",
+        "offset": [
+          -11,
+          -3,
+          -3
+        ],
+        "pitch": -0.3,
+        "yaw": 2.4,
+        "z": -3
+      },
+      "sockets": [
+        {
+          "name": "centre",
+          "dist": 14
+        },
+        {
+          "name": "rim",
+          "dist": 27
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "id": "fire-wheel",
+      "label": "Fire-wheel Movement",
+      "clip": "fire-wheel",
+      "durationSec": 3.2,
+      "params": {
+        "speed": 150,
+        "color": "#ff7a1a"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: twin wheels of divine flame carry the protector over any ground at impossible speed, leaving a burning wake."
+    },
+    {
+      "id": "spear-strike",
+      "label": "Divine Spear Strikes",
+      "clip": "spear-strike",
+      "durationSec": 2.8,
+      "params": {
+        "strikes": 3,
+        "color": "#ff7a1a"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: three consecrated thrusts, each loosing a crescent of heavenly fire along the spear’s line."
+    },
+    {
+      "id": "ribbon-control",
+      "label": "Celestial Ribbon Control",
+      "clip": "ribbon-control",
+      "durationSec": 3,
+      "params": {
+        "ribbons": 2,
+        "color": "#d8242c"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: living silk ribbons answer the protector’s hands, lashing, binding and shielding at will."
+    }
+  ],
+  "poseChannels": {
+    "fx1": "fire wheels on (0..1)",
+    "fx2": "ribbon control (ribbons pulled to hands)"
+  },
+  "palette": {
+    "skin": "#f1cba8",
+    "skinShade": "#b8705f",
+    "hair": "#1a1520",
+    "red": "#d8242c",
+    "redDeep": "#9d1520",
+    "lacquer": "#b3202a",
+    "gold": "#f2c14e",
+    "goldDeep": "#b27d22",
+    "cream": "#f4e7cf",
+    "creamShade": "#c8b08a",
+    "fire": "#ff7a1a",
+    "fireHi": "#ffc83a",
+    "fireCore": "#fff3b0",
+    "iris": "#ff9a1e"
+  },
+  "generated": "code-only (React/TypeScript SVG, procedural rig, resvg raster)"
+}

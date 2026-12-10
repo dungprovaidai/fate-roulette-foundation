@@ -1,0 +1,8 @@
+{
+  "id": "grim-reaper",
+  "version": "v001",
+  "package": "engine/characters/death-thunder/characters/grim-reaper",
+  "entry": "engine/characters/death-thunder/characters/grim-reaper/index.ts",
+  "approved": false,
+  "appearedInEpisode": false
+}

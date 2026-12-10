@@ -1,0 +1,391 @@
+{
+  "schema": "fate-roulette/character-package@1",
+  "id": "dullahan",
+  "name": "Dullahan",
+  "role": "hunter",
+  "version": "v001",
+  "status": "proposed",
+  "approved": false,
+  "appearedInEpisode": false,
+  "tagline": "The headless rider who calls your name — and the road itself answers.",
+  "heightUnits": 262,
+  "generator": "code-only (TypeScript + Canvas 2D); no AI imagery, no downloaded art",
+  "files": {
+    "entry": "index.ts",
+    "character": "character.ts",
+    "rig": "rig.ts",
+    "clips": "clips.ts",
+    "abilities": "abilities.ts",
+    "weapon": "weapon.ts",
+    "portrait": "portrait.png",
+    "designSheet": "design-sheet.png",
+    "integrationExample": "integration-example.tsx"
+  },
+  "paths": {
+    "portrait": "assets/characters/dullahan/v001/portrait.png",
+    "designSheet": "assets/characters/dullahan/v001/design-sheet.png",
+    "rig": "assets/characters/dullahan/v001/rig.ts"
+  },
+  "weapon": {
+    "id": "hearse-toll",
+    "name": "Hearse-Toll",
+    "gripS": 96,
+    "span": 62,
+    "length": 232
+  },
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "hollow-grin"
+  ],
+  "sockets": [
+    "weaponGrip",
+    "weaponBase",
+    "weaponTip",
+    "weaponBlade",
+    "handL",
+    "handR",
+    "head",
+    "headEyes",
+    "chest",
+    "back",
+    "neckVoid",
+    "aura",
+    "footL",
+    "footR"
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — glaive planted, head swinging",
+      "durationSec": 3.2,
+      "loop": true,
+      "mounted": false,
+      "contacts": [],
+      "tags": []
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient — cold sway",
+      "durationSec": 3.6,
+      "loop": true,
+      "mounted": false,
+      "contacts": [],
+      "tags": [
+        "ambient"
+      ]
+    },
+    {
+      "id": "walk",
+      "label": "Walk — inexorable stride",
+      "durationSec": 1.5,
+      "loop": true,
+      "mounted": false,
+      "contacts": [
+        "footL",
+        "footR"
+      ],
+      "tags": []
+    },
+    {
+      "id": "run",
+      "label": "Run — pursuit lope",
+      "durationSec": 0.74,
+      "loop": true,
+      "mounted": false,
+      "contacts": [
+        "footL",
+        "footR"
+      ],
+      "tags": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — slow pivot, head follows",
+      "durationSec": 1.1,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "pivot"
+      ],
+      "tags": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — the head scans",
+      "durationSec": 1.8,
+      "loop": false,
+      "mounted": false,
+      "contacts": [],
+      "tags": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready stance — glaive couched",
+      "durationSec": 0.9,
+      "loop": true,
+      "mounted": false,
+      "contacts": [],
+      "tags": []
+    },
+    {
+      "id": "slash",
+      "label": "Basic attack — reaping slash",
+      "durationSec": 1.2,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "hit",
+        "footL"
+      ],
+      "tags": [
+        "attack"
+      ]
+    },
+    {
+      "id": "backslash",
+      "label": "Secondary attack — rising back-cut",
+      "durationSec": 1.2,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "hit"
+      ],
+      "tags": [
+        "attack"
+      ]
+    },
+    {
+      "id": "cleave",
+      "label": "Heavy attack — overhead gravefall",
+      "durationSec": 1.6,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "hit",
+        "footL"
+      ],
+      "tags": [
+        "attack",
+        "heavy"
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — phantom sidestep",
+      "durationSec": 0.8,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "footL"
+      ],
+      "tags": [
+        "evade"
+      ]
+    },
+    {
+      "id": "defend",
+      "label": "Defense — haft guard",
+      "durationSec": 0.9,
+      "loop": false,
+      "mounted": false,
+      "contacts": [
+        "block"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — the head rolls",
+      "durationSec": 0.8,
+      "loop": false,
+      "mounted": false,
+      "contacts": [],
+      "tags": [
+        "reaction"
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured — dragging, flame guttering",
+      "durationSec": 2.6,
+      "loop": true,
+      "mounted": false,
+      "contacts": [],
+      "tags": [
+        "state"
+      ]
+    },
+    {
+      "id": "gaze",
+      "label": "Signature — cursed gaze (head raised)",
+      "durationSec": 2.6,
+      "loop": false,
+      "mounted": false,
+      "contacts": [],
+      "tags": [
+        "signature"
+      ]
+    },
+    {
+      "id": "victory",
+      "label": "Victory — the head laughs",
+      "durationSec": 2.4,
+      "loop": false,
+      "mounted": false,
+      "contacts": [],
+      "tags": [
+        "finish"
+      ]
+    },
+    {
+      "id": "mount_idle",
+      "label": "Mounted idle — mare stamps, fire breathes",
+      "durationSec": 3,
+      "loop": true,
+      "mounted": true,
+      "contacts": [],
+      "tags": []
+    },
+    {
+      "id": "mount_walk",
+      "label": "Mounted walk",
+      "durationSec": 1.4,
+      "loop": true,
+      "mounted": true,
+      "contacts": [
+        "hoofLH",
+        "hoofLF",
+        "hoofRH",
+        "hoofRF"
+      ],
+      "tags": []
+    },
+    {
+      "id": "mount_gallop",
+      "label": "Mounted gallop — pursuit",
+      "durationSec": 0.56,
+      "loop": true,
+      "mounted": true,
+      "contacts": [
+        "hoofRH",
+        "hoofLH",
+        "hoofRF",
+        "hoofLF"
+      ],
+      "tags": []
+    },
+    {
+      "id": "mount_charge",
+      "label": "Signature — spectral charge",
+      "durationSec": 2.2,
+      "loop": false,
+      "mounted": true,
+      "contacts": [
+        "apex",
+        "hoofLF"
+      ],
+      "tags": [
+        "signature"
+      ]
+    },
+    {
+      "id": "mount_slash",
+      "label": "Mounted secondary attack — passing cut",
+      "durationSec": 1.4,
+      "loop": false,
+      "mounted": true,
+      "contacts": [
+        "hit"
+      ],
+      "tags": [
+        "attack"
+      ]
+    },
+    {
+      "id": "mount_rear",
+      "label": "Mounted evade — rearing sidestep",
+      "durationSec": 1.6,
+      "loop": false,
+      "mounted": true,
+      "contacts": [
+        "apex",
+        "hoofLF"
+      ],
+      "tags": [
+        "evade"
+      ]
+    },
+    {
+      "id": "summon",
+      "label": "Signature — ghost cavalry summons",
+      "durationSec": 3.2,
+      "loop": false,
+      "mounted": true,
+      "contacts": [],
+      "tags": [
+        "signature"
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spectral-charge",
+      "name": "Spectral Charge",
+      "clip": "mount_charge",
+      "durationSec": 2.2,
+      "lore": "proposed",
+      "params": {
+        "color": "#38e8c8",
+        "core": "#bafff0",
+        "echoes": 5
+      },
+      "summary": "Mournmare rears, then blurs forward: ghost-fire wake, trailing riders and a hoofprint shockwave."
+    },
+    {
+      "id": "cursed-gaze",
+      "name": "Cursed Gaze",
+      "clip": "gaze",
+      "durationSec": 2.6,
+      "lore": "proposed",
+      "params": {
+        "color": "#7dffa0",
+        "core": "#e8fff0",
+        "range": 560
+      },
+      "summary": "The raised head locks eyes: a sickly cone of light, a rune-brand drawn on the target point, the world drains of colour."
+    },
+    {
+      "id": "ghost-cavalry",
+      "name": "Ghost Cavalry Summoning",
+      "clip": "summon",
+      "durationSec": 3.2,
+      "lore": "proposed",
+      "params": {
+        "color": "#38e8c8",
+        "core": "#bafff0",
+        "riders": 6
+      },
+      "summary": "A grave-rift tears open behind him; a spectral troop of riders thunders out of it and across the field."
+    }
+  ],
+  "palette": [
+    "#2a2f3c",
+    "#18302e",
+    "#2bd49a",
+    "#aeb8b0",
+    "#141a33",
+    "#8a6a34"
+  ],
+  "qa": {
+    "method": "Headless Skia (Node) renders of the same draw code: turnarounds, clip contact frames, ability frames, portrait, design sheet.",
+    "browserPlaybackInspected": false,
+    "visualScore": null,
+    "note": "No numeric score is claimed; owner review required."
+  }
+}

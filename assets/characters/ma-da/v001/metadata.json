@@ -1,0 +1,302 @@
+{
+  "id": "ma-da",
+  "version": "v001",
+  "name": "Ma Da",
+  "nameVi": "Ma Da",
+  "role": "hunter",
+  "status": "proposed",
+  "approved": false,
+  "appearances": [],
+  "portrait": "assets/characters/ma-da/v001/portrait.png",
+  "designSheet": "assets/characters/ma-da/v001/design-sheet.png",
+  "rig": "engine/characters/folklore/ma-da/v001/index.ts",
+  "renderer": "engine/characters/folklore/core/CharacterView.tsx",
+  "height": 300,
+  "palette": [
+    "#9db3bf",
+    "#0d151b",
+    "#8f9b8b",
+    "#2a4332",
+    "#76704f",
+    "#bfe6ff"
+  ],
+  "tagline": "The river keeps what it takes.",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — hovering drift",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "ambient",
+      "label": "Ambient — twitch & slow look",
+      "category": "idle",
+      "frames": 150,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — dragging shamble",
+      "category": "locomotion",
+      "frames": 60,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 30,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Pursuit — gliding swim-lunge",
+      "category": "locomotion",
+      "frames": 28,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — slow spectral spin",
+      "category": "locomotion",
+      "frames": 44,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — head snaps, hair lifts",
+      "category": "idle",
+      "frames": 30,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — predator crouch",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "attack1",
+      "label": "Claw rake — lunging swipe",
+      "category": "combat",
+      "frames": 40,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 14,
+          "kind": "strike",
+          "sock": "handL"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Drowning-line lash",
+      "category": "combat",
+      "frames": 46,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 17,
+          "kind": "strike",
+          "sock": "tip"
+        }
+      ]
+    },
+    {
+      "id": "attack3",
+      "label": "Dive grab — drag under",
+      "category": "combat",
+      "frames": 64,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 30,
+          "kind": "grab",
+          "sock": "handL"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — liquid slip",
+      "category": "combat",
+      "frames": 34,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Defend — shroud of hair",
+      "category": "combat",
+      "frames": 80,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit — rippling recoil",
+      "category": "reaction",
+      "frames": 28,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 3,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured — one-armed crawl",
+      "category": "state",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "sig1",
+      "label": "Emergence — rising through the water plane",
+      "category": "signature",
+      "frames": 70,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 30,
+          "kind": "splash",
+          "sock": "root"
+        }
+      ]
+    },
+    {
+      "id": "sig2",
+      "label": "Spectral hands — arms raised in summons",
+      "category": "signature",
+      "frames": 80,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "sig3",
+      "label": "Drowning illusion — tide in the lungs",
+      "category": "signature",
+      "frames": 90,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "crawl",
+      "label": "Crawl — limbs dragging",
+      "category": "locomotion",
+      "frames": 40,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "swim",
+      "label": "Swim — slow breaststroke glide",
+      "category": "locomotion",
+      "frames": 48,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — rising, hair in a halo",
+      "category": "state",
+      "frames": 70,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — dissolving beneath the surface",
+      "category": "state",
+      "frames": 80,
+      "loop": false,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "neutral",
+      "label": "Neutral — vacant stare"
+    },
+    {
+      "id": "angry",
+      "label": "Angry"
+    },
+    {
+      "id": "fearful",
+      "label": "Fearful"
+    },
+    {
+      "id": "confident",
+      "label": "Confident"
+    },
+    {
+      "id": "surprised",
+      "label": "Surprised"
+    },
+    {
+      "id": "exhausted",
+      "label": "Exhausted"
+    },
+    {
+      "id": "injured",
+      "label": "Injured"
+    },
+    {
+      "id": "special",
+      "label": "Drowned smile — water spills from the mouth"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "underwater-emergence",
+      "name": "Underwater Emergence",
+      "nameVi": "Trồi lên từ nước",
+      "loreStatus": "proposed",
+      "clip": "sig1",
+      "frames": 70,
+      "summary": "She rises through the surface of any still water — puddle, well or river — and the water follows her up."
+    },
+    {
+      "id": "spectral-water-hands",
+      "name": "Spectral Water Hands",
+      "nameVi": "Bàn tay nước",
+      "loreStatus": "proposed",
+      "clip": "sig2",
+      "frames": 80,
+      "summary": "Pale hands of living water reach up from the ground and clutch at ankles."
+    },
+    {
+      "id": "drowning-illusion",
+      "name": "Drowning Illusion",
+      "nameVi": "Ảo giác chết đuối",
+      "loreStatus": "proposed",
+      "clip": "sig3",
+      "frames": 90,
+      "summary": "The air turns to cold water: sound drowns, light wavers, and pale faces drift past in the tide."
+    }
+  ],
+  "weaponStates": [
+    "drawn",
+    "none"
+  ],
+  "fps": 30,
+  "provenance": "Generated entirely from source code (procedural 2.5D rig + SVG). No AI imagery, downloaded art or recorded animation.",
+  "rights": "original-code-generated; owner approval pending"
+}

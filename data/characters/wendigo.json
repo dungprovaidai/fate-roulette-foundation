@@ -1,0 +1,44 @@
+{
+  "id": "wendigo",
+  "name": "Wendigo",
+  "nameVi": "Quỷ đói băng giá",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original fantasy wilderness hunger-spirit (respectful, non-ceremonial interpretation)",
+  "loreStatus": "proposed",
+  "powers": [
+    "Predatory Pursuit",
+    "Frost Camouflage",
+    "Freezing Aura"
+  ],
+  "limits": [
+    "Camouflage breaks when it attacks",
+    "Warmth and fire drive back the freezing aura",
+    "Slow and wary while stalking"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/wendigo/v001/portrait.png",
+    "designSheet": "assets/characters/wendigo/v001/design-sheet.png",
+    "rig": "engine/characters/mythic-beasts/wendigo/v001/",
+    "voice": null,
+    "description": "Emaciated 3.3 m winter stalker: ash-blue skin over ribs, frost crystals, antlered elk-skull face, hollow glowing eyes, bone glaive.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

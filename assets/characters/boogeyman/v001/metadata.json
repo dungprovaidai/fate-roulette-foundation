@@ -1,0 +1,338 @@
+{
+  "id": "boogeyman",
+  "version": "v001",
+  "status": "proposed-unapproved",
+  "heightM": 3.2,
+  "unitsHeight": 600,
+  "weapon": {
+    "id": "cursed-sack",
+    "label": "The Hungry Sack",
+    "stowedLabel": "Tied shut, slung on the back"
+  },
+  "palette": [
+    {
+      "name": "Nightcoat",
+      "hex": "#221b3d"
+    },
+    {
+      "name": "Burlap",
+      "hex": "#7d6741"
+    },
+    {
+      "name": "Ash skin",
+      "hex": "#8f8c9b"
+    },
+    {
+      "name": "Ember eye",
+      "hex": "#f2ffb4"
+    },
+    {
+      "name": "Curse violet",
+      "hex": "#9a6bff"
+    },
+    {
+      "name": "Seal red",
+      "hex": "#b22a2a"
+    }
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — stooped, sack creaking",
+      "category": "idle",
+      "frames": 160,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — rasping inhale",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "walk",
+      "label": "Walk — long loping drag",
+      "category": "locomotion",
+      "frames": 60,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 30
+      }
+    },
+    {
+      "id": "run",
+      "label": "Run — spidering sprint",
+      "category": "locomotion",
+      "frames": 30,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 15
+      }
+    },
+    {
+      "id": "turn",
+      "label": "Turn — neck-first swivel",
+      "category": "locomotion",
+      "frames": 44,
+      "loop": false,
+      "contacts": {
+        "head": 8
+      }
+    },
+    {
+      "id": "alert",
+      "label": "Alert — head snaps up, listening",
+      "category": "idle",
+      "frames": 90,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "ready",
+      "label": "Ready — sack held open, hungry",
+      "category": "idle",
+      "frames": 100,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "swipe",
+      "label": "Attack I — clawing swipe",
+      "category": "attack",
+      "frames": 38,
+      "loop": false,
+      "contacts": {
+        "anticipation": 9,
+        "contact": 16,
+        "release": 24
+      }
+    },
+    {
+      "id": "sack_swing",
+      "label": "Attack II — cursed sack swing",
+      "category": "attack",
+      "frames": 46,
+      "loop": false,
+      "contacts": {
+        "anticipation": 12,
+        "contact": 20,
+        "release": 30
+      }
+    },
+    {
+      "id": "pounce",
+      "label": "Attack III — hunting pounce",
+      "category": "attack",
+      "frames": 66,
+      "loop": false,
+      "contacts": {
+        "anticipation": 22,
+        "contact": 34,
+        "release": 44
+      }
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — fold and slither",
+      "category": "defense",
+      "frames": 30,
+      "loop": false,
+      "contacts": {
+        "slip": 10
+      }
+    },
+    {
+      "id": "defend",
+      "label": "Defense — coat-and-sack guard",
+      "category": "defense",
+      "frames": 40,
+      "loop": false,
+      "contacts": {
+        "brace": 10,
+        "impact": 18
+      }
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — folding recoil",
+      "category": "reaction",
+      "frames": 28,
+      "loop": false,
+      "contacts": {
+        "impact": 4
+      }
+    },
+    {
+      "id": "injured",
+      "label": "Injured — flickering, hunched",
+      "category": "reaction",
+      "frames": 90,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "shadow_step",
+      "label": "Ability — Shadow Step",
+      "category": "ability",
+      "frames": 70,
+      "loop": false,
+      "contacts": {
+        "vanish": 18,
+        "emerge": 40
+      }
+    },
+    {
+      "id": "capture",
+      "label": "Ability — Supernatural Capture",
+      "category": "ability",
+      "frames": 90,
+      "loop": false,
+      "contacts": {
+        "anticipation": 20,
+        "contact": 36,
+        "release": 56
+      }
+    },
+    {
+      "id": "nightmare",
+      "label": "Ability — Nightmare Manifestation",
+      "category": "ability",
+      "frames": 96,
+      "loop": false,
+      "contacts": {
+        "anticipation": 24,
+        "contact": 40,
+        "release": 60
+      }
+    },
+    {
+      "id": "victory",
+      "label": "Victory — silent cackle",
+      "category": "emote",
+      "frames": 90,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — dragged into the sack",
+      "category": "emote",
+      "frames": 80,
+      "loop": false,
+      "contacts": {
+        "collapse": 26
+      }
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "grin"
+  ],
+  "abilities": [
+    {
+      "id": "shadow-step",
+      "label": "Shadow Movement — Shadow Step",
+      "clip": "shadow_step",
+      "frames": 70,
+      "contact": 38,
+      "loreStatus": "proposed",
+      "params": {
+        "distance": 300
+      },
+      "description": "He collapses into his own shadow and slides across the ground as a smear of darkness, re-forming ahead of the prey."
+    },
+    {
+      "id": "sack-capture",
+      "label": "Supernatural Capture — The Hungry Sack",
+      "clip": "capture",
+      "frames": 90,
+      "contact": 36,
+      "loreStatus": "proposed",
+      "params": {
+        "range": 380
+      },
+      "description": "The sack gapes impossibly wide; black hands and a violet draught pull the target toward the mouth."
+    },
+    {
+      "id": "nightmare-bloom",
+      "label": "Nightmare Manifestation",
+      "clip": "nightmare",
+      "frames": 96,
+      "contact": 40,
+      "loreStatus": "proposed",
+      "params": {
+        "figments": 14
+      },
+      "description": "Shadows around him fill with clawing figments and unblinking eyes — the target’s fears take shape."
+    }
+  ],
+  "sockets": [
+    {
+      "id": "ground-l",
+      "kind": "ground"
+    },
+    {
+      "id": "ground-r",
+      "kind": "ground"
+    },
+    {
+      "id": "sack-mouth",
+      "kind": "effect"
+    },
+    {
+      "id": "sack-center",
+      "kind": "effect"
+    },
+    {
+      "id": "weapon-contact",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "hand-l",
+      "kind": "effect"
+    },
+    {
+      "id": "hand-r",
+      "kind": "weapon-grip"
+    },
+    {
+      "id": "hat-apex",
+      "kind": "effect"
+    },
+    {
+      "id": "eyes",
+      "kind": "face"
+    }
+  ],
+  "cams": {
+    "full": {
+      "cx": 30,
+      "cy": -290,
+      "h": 700
+    },
+    "face": {
+      "cx": 6,
+      "cy": -500,
+      "h": 220
+    },
+    "portrait": {
+      "cx": 20,
+      "cy": -405,
+      "h": 470
+    }
+  },
+  "source": "engine/characters/ocean-nightmares/characters/boogeyman/index.ts",
+  "provenance": "Generated entirely by procedural TypeScript/SVG code. No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

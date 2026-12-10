@@ -1,0 +1,300 @@
+{
+  "id": "thay-phap",
+  "version": "v001",
+  "name": "The Exorcist",
+  "nameVi": "Thầy pháp",
+  "role": "protector",
+  "status": "proposed",
+  "approved": false,
+  "appearances": [],
+  "portrait": "assets/characters/thay-phap/v001/portrait.png",
+  "designSheet": "assets/characters/thay-phap/v001/design-sheet.png",
+  "rig": "engine/characters/folklore/thay-phap/v001/index.ts",
+  "renderer": "engine/characters/folklore/core/CharacterView.tsx",
+  "height": 304,
+  "palette": [
+    "#2a3963",
+    "#5b2b29",
+    "#d0a24a",
+    "#bb8d69",
+    "#a8302a",
+    "#7b3f2b"
+  ],
+  "tagline": "Where the ward is drawn, the dark stops.",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — centred, mudra at chest",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "ambient",
+      "label": "Ambient — chanting nod & hand circles",
+      "category": "idle",
+      "frames": 120,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — measured processional steps",
+      "category": "locomotion",
+      "frames": 48,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 24,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Run — robes streaming",
+      "category": "locomotion",
+      "frames": 26,
+      "loop": true,
+      "contacts": [
+        {
+          "f": 0,
+          "kind": "footL"
+        },
+        {
+          "f": 13,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn — sword circles, body follows",
+      "category": "locomotion",
+      "frames": 38,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — sword rises, eyes sharp",
+      "category": "idle",
+      "frames": 26,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — horse stance, sword high",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "attack1",
+      "label": "Peach-wood slash with palm thrust",
+      "category": "combat",
+      "frames": 40,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 14,
+          "kind": "strike",
+          "sock": "edgeMid"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Palm strike — seal-hand thrust",
+      "category": "combat",
+      "frames": 36,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 13,
+          "kind": "strike",
+          "sock": "handL"
+        }
+      ]
+    },
+    {
+      "id": "attack3",
+      "label": "Descending strike — leap & seal slam",
+      "category": "combat",
+      "frames": 66,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 30,
+          "kind": "impact",
+          "sock": "tip"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — flowing back-step",
+      "category": "combat",
+      "frames": 38,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 14,
+          "kind": "footR"
+        }
+      ]
+    },
+    {
+      "id": "defend",
+      "label": "Ward stance — crossed block",
+      "category": "combat",
+      "frames": 60,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit — staggered, robe flares",
+      "category": "reaction",
+      "frames": 28,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 3,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured — leaning on the sword",
+      "category": "state",
+      "frames": 90,
+      "loop": true,
+      "contacts": []
+    },
+    {
+      "id": "sig1",
+      "label": "Talismans — draw, flick, ward",
+      "category": "signature",
+      "frames": 84,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "sig2",
+      "label": "Seal formation — stamp & inscribe",
+      "category": "signature",
+      "frames": 100,
+      "loop": false,
+      "contacts": [
+        {
+          "f": 20,
+          "kind": "footL"
+        }
+      ]
+    },
+    {
+      "id": "sig3",
+      "label": "Purification — prayer and rising light",
+      "category": "signature",
+      "frames": 110,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — fist-and-palm salute",
+      "category": "state",
+      "frames": 90,
+      "loop": false,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — kneeling, sword fallen",
+      "category": "state",
+      "frames": 64,
+      "loop": false,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    {
+      "id": "neutral",
+      "label": "Neutral — composed"
+    },
+    {
+      "id": "angry",
+      "label": "Angry"
+    },
+    {
+      "id": "fearful",
+      "label": "Fearful"
+    },
+    {
+      "id": "confident",
+      "label": "Confident"
+    },
+    {
+      "id": "surprised",
+      "label": "Surprised"
+    },
+    {
+      "id": "exhausted",
+      "label": "Exhausted"
+    },
+    {
+      "id": "injured",
+      "label": "Injured"
+    },
+    {
+      "id": "special",
+      "label": "Chanting — eyes lowered, lips moving"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "protective-talismans",
+      "name": "Protective Talismans",
+      "nameVi": "Bùa hộ mệnh",
+      "loreStatus": "proposed",
+      "clip": "sig1",
+      "frames": 84,
+      "summary": "Charms leap from his sash and orbit him, weaving a golden ward that turns aside spiritual harm."
+    },
+    {
+      "id": "sealing-formation",
+      "name": "Sealing Formation",
+      "nameVi": "Trận pháp phong ấn",
+      "loreStatus": "proposed",
+      "clip": "sig2",
+      "frames": 100,
+      "summary": "He inscribes a bát-quái formation into the earth; light pillars rise and anything inside is bound."
+    },
+    {
+      "id": "spiritual-purification",
+      "name": "Spiritual Purification",
+      "nameVi": "Thanh tẩy tâm linh",
+      "loreStatus": "proposed",
+      "clip": "sig3",
+      "frames": 110,
+      "summary": "Palms together, he chants; incense-smoke and lotus light rise, burning away every lingering curse."
+    }
+  ],
+  "weaponStates": [
+    "drawn",
+    "sheathed",
+    "none"
+  ],
+  "fps": 30,
+  "provenance": "Generated entirely from source code (procedural 2.5D rig + SVG). No AI imagery, downloaded art or recorded animation.",
+  "rights": "original-code-generated; owner approval pending"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "nine-lived-black-cat",
+  "version": "v001",
+  "package": "engine/characters/death-thunder/characters/nine-lived-black-cat",
+  "entry": "engine/characters/death-thunder/characters/nine-lived-black-cat/index.ts",
+  "approved": false,
+  "appearedInEpisode": false
+}

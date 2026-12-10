@@ -1,0 +1,344 @@
+{
+  "id": "toy-general",
+  "version": "v001",
+  "status": "proposed-unapproved",
+  "heightM": 0.35,
+  "unitsHeight": 330,
+  "weapon": {
+    "id": "miniature-saber",
+    "label": "Miniature saber “Tick”",
+    "stowedLabel": "Sheathed at the hip"
+  },
+  "palette": [
+    {
+      "name": "Lacquer red",
+      "hex": "#b3283a"
+    },
+    {
+      "name": "Engraved brass",
+      "hex": "#dbab45"
+    },
+    {
+      "name": "Parade navy",
+      "hex": "#1d2c5e"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#f2dcbc"
+    },
+    {
+      "name": "Plume",
+      "hex": "#e23b4a"
+    },
+    {
+      "name": "Tin steel",
+      "hex": "#cfd9e2"
+    }
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — at attention, key ticking",
+      "category": "idle",
+      "frames": 96,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient — spring tremor",
+      "category": "idle",
+      "frames": 60,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "walk",
+      "label": "Walk — parade march",
+      "category": "locomotion",
+      "frames": 32,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 16
+      }
+    },
+    {
+      "id": "run",
+      "label": "Run — clockwork trundle",
+      "category": "locomotion",
+      "frames": 18,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 9
+      }
+    },
+    {
+      "id": "turn",
+      "label": "Turn — heel pivot",
+      "category": "locomotion",
+      "frames": 30,
+      "loop": false,
+      "contacts": {
+        "pivot": 10
+      }
+    },
+    {
+      "id": "alert",
+      "label": "Alert — snap to attention",
+      "category": "idle",
+      "frames": 70,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "ready",
+      "label": "Ready — en garde",
+      "category": "idle",
+      "frames": 72,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "slash",
+      "label": "Attack I — saber slash",
+      "category": "attack",
+      "frames": 34,
+      "loop": false,
+      "contacts": {
+        "anticipation": 7,
+        "contact": 13,
+        "release": 20
+      }
+    },
+    {
+      "id": "riposte",
+      "label": "Attack II — lunging riposte",
+      "category": "attack",
+      "frames": 38,
+      "loop": false,
+      "contacts": {
+        "anticipation": 8,
+        "contact": 14,
+        "release": 22
+      }
+    },
+    {
+      "id": "cleave",
+      "label": "Attack III — leaping cleave",
+      "category": "attack",
+      "frames": 52,
+      "loop": false,
+      "contacts": {
+        "anticipation": 16,
+        "contact": 25,
+        "release": 34
+      }
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — spring hop",
+      "category": "defense",
+      "frames": 24,
+      "loop": false,
+      "contacts": {
+        "launch": 5,
+        "land": 17
+      }
+    },
+    {
+      "id": "defend",
+      "label": "Defense — blade parry",
+      "category": "defense",
+      "frames": 36,
+      "loop": false,
+      "contacts": {
+        "brace": 8,
+        "impact": 14
+      }
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — rattle",
+      "category": "reaction",
+      "frames": 24,
+      "loop": false,
+      "contacts": {
+        "impact": 3
+      }
+    },
+    {
+      "id": "injured",
+      "label": "Injured — unwinding limp",
+      "category": "reaction",
+      "frames": 80,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "summon",
+      "label": "Ability — Muster the Toy Legion",
+      "category": "ability",
+      "frames": 80,
+      "loop": false,
+      "contacts": {
+        "anticipation": 14,
+        "contact": 24,
+        "release": 30
+      }
+    },
+    {
+      "id": "shield_form",
+      "label": "Ability — Shield Formation",
+      "category": "ability",
+      "frames": 84,
+      "loop": false,
+      "contacts": {
+        "anticipation": 12,
+        "contact": 26,
+        "release": 40
+      }
+    },
+    {
+      "id": "charge",
+      "label": "Ability — Mechanical Charge",
+      "category": "ability",
+      "frames": 70,
+      "loop": false,
+      "contacts": {
+        "windup": 22,
+        "contact": 30,
+        "release": 48
+      }
+    },
+    {
+      "id": "victory",
+      "label": "Victory — saber salute",
+      "category": "emote",
+      "frames": 80,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — spring runs down",
+      "category": "emote",
+      "frames": 76,
+      "loop": false,
+      "contacts": {
+        "collapse": 30
+      }
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "stern"
+  ],
+  "abilities": [
+    {
+      "id": "toy-legion",
+      "label": "Toy Soldier Summoning — Muster the Legion",
+      "clip": "summon",
+      "frames": 80,
+      "contact": 24,
+      "loreStatus": "proposed",
+      "params": {
+        "soldiers": 12
+      },
+      "description": "The General stamps his saber and a rank of tin soldiers winds up out of a clockwork sigil to stand at attention."
+    },
+    {
+      "id": "shield-formation",
+      "label": "Coordinated Shield Formation",
+      "clip": "shield_form",
+      "frames": 84,
+      "contact": 26,
+      "loreStatus": "proposed",
+      "params": {
+        "soldiers": 12
+      },
+      "description": "A barked order snaps the soldiers into an interlocked brass-shield arc that flashes with a protective glint."
+    },
+    {
+      "id": "mechanical-charge",
+      "label": "Mechanical Charge",
+      "clip": "charge",
+      "frames": 70,
+      "contact": 30,
+      "loreStatus": "proposed",
+      "params": {
+        "distance": 520
+      },
+      "description": "The key spins to a blur and the General bursts forward at the head of a wedge of soldiers, trailing sparks and gear teeth."
+    }
+  ],
+  "sockets": [
+    {
+      "id": "ground-l",
+      "kind": "ground"
+    },
+    {
+      "id": "ground-r",
+      "kind": "ground"
+    },
+    {
+      "id": "wind-key",
+      "kind": "effect"
+    },
+    {
+      "id": "hand-l",
+      "kind": "effect"
+    },
+    {
+      "id": "hand-r",
+      "kind": "weapon-grip"
+    },
+    {
+      "id": "weapon-tip",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "weapon-hilt",
+      "kind": "effect"
+    },
+    {
+      "id": "weapon-butt",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "plume-top",
+      "kind": "effect"
+    },
+    {
+      "id": "eyes",
+      "kind": "face"
+    }
+  ],
+  "cams": {
+    "full": {
+      "cx": 10,
+      "cy": -160,
+      "h": 380
+    },
+    "face": {
+      "cx": 4,
+      "cy": -236,
+      "h": 170
+    },
+    "portrait": {
+      "cx": 8,
+      "cy": -250,
+      "h": 270
+    }
+  },
+  "source": "engine/characters/ocean-nightmares/characters/toy-general/index.ts",
+  "provenance": "Generated entirely by procedural TypeScript/SVG code. No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

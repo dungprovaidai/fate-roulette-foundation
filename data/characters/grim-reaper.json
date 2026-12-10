@@ -1,0 +1,48 @@
+{
+  "id": "grim-reaper",
+  "name": "The Grim Reaper",
+  "nameVi": "Thần Chết",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Folklore / original interpretation",
+  "loreStatus": "proposed",
+  "powers": [
+    "Soul extraction",
+    "Spectral movement",
+    "Death mark"
+  ],
+  "limits": [
+    "Cannot harm what has not been marked or touched by the scythe",
+    "Spectral movement leaves afterimages that reveal his path"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "New batch-05 candidate; proposed lore, no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "approved": false,
+    "portrait": "assets/characters/grim-reaper/v001/portrait.png",
+    "designSheet": "assets/characters/grim-reaper/v001/design-sheet.png",
+    "rig": "engine/characters/death-thunder/characters/grim-reaper/",
+    "description": "Tall hovering skeletal death in layered torn violet-black robes, bone pauldron spikes, ember-eyed skull under a deep hood, belt hourglass and an ornate runed soul-scythe.",
+    "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+    "proposedPowers": [
+      "Soul extraction",
+      "Spectral movement",
+      "Death mark"
+    ],
+    "loreStatus": "proposed",
+    "status": "proposed-unapproved"
+  }
+}

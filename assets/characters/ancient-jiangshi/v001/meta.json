@@ -1,0 +1,378 @@
+{
+  "id": "ancient-jiangshi",
+  "name": "Ancient Jiangshi",
+  "role": "hunter",
+  "version": "v001",
+  "status": "concept",
+  "approved": false,
+  "appeared": false,
+  "source": "engine/characters/undead-hunters/characters/ancient-jiangshi/v001",
+  "heightUnits": 172,
+  "unit": "cm-equivalent",
+  "portrait": "assets/characters/ancient-jiangshi/v001/portrait.png",
+  "designSheet": "assets/characters/ancient-jiangshi/v001/design-sheet.png",
+  "turnaround": "assets/characters/ancient-jiangshi/v001/turnaround.png",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle (rigid, twitching)",
+      "durationSec": 4.2,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Ambient Breathing",
+      "durationSec": 3,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Hop (stiff advance)",
+      "durationSec": 0.9,
+      "loop": true,
+      "rootSpeed": 88.88888888888889,
+      "contacts": [
+        {
+          "t": 0.2,
+          "kind": "foot",
+          "label": "both feet land"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "Pursuit Hop",
+      "durationSec": 0.62,
+      "loop": true,
+      "rootSpeed": 270.9677419354839,
+      "contacts": [
+        {
+          "t": 0.15,
+          "kind": "foot",
+          "label": "both feet land"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "label": "Turn (pivot 360°)",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert (snapping head)",
+      "durationSec": 3,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready Stance",
+      "durationSec": 2.4,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack",
+      "label": "Claw Rake",
+      "durationSec": 1,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.45,
+          "kind": "hit",
+          "label": "claw rake"
+        }
+      ]
+    },
+    {
+      "id": "attack2",
+      "label": "Lunge Bite",
+      "durationSec": 1.1,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.5,
+          "kind": "hit",
+          "label": "bite"
+        }
+      ]
+    },
+    {
+      "id": "heavy",
+      "label": "Ge Sweep (heavy)",
+      "durationSec": 1.7,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.8,
+          "kind": "hit",
+          "label": "ge blade contact"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Back-hop (dodge)",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Cross-arm Ward",
+      "durationSec": 1.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit Reaction",
+      "durationSec": 0.85,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.07,
+          "kind": "hit",
+          "label": "impact"
+        }
+      ]
+    },
+    {
+      "id": "injured",
+      "label": "Injured (limp)",
+      "durationSec": 2.6,
+      "loop": true,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "switch-weapon",
+      "label": "Weapon Switch (ge → bell)",
+      "durationSec": 1.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.72,
+          "kind": "draw",
+          "label": "weapon swap"
+        }
+      ]
+    },
+    {
+      "id": "supernatural-leap",
+      "label": "Supernatural Leap",
+      "durationSec": 2.4,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 0.75,
+          "kind": "cast",
+          "label": "launch"
+        },
+        {
+          "t": 1.55,
+          "kind": "land",
+          "label": "impact"
+        }
+      ]
+    },
+    {
+      "id": "life-absorb",
+      "label": "Life-energy Absorption",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1,
+          "kind": "cast",
+          "label": "draw begins"
+        }
+      ]
+    },
+    {
+      "id": "summon",
+      "label": "Cursed Summoning",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": [
+        {
+          "t": 1.05,
+          "kind": "cast",
+          "label": "bell toll 1"
+        },
+        {
+          "t": 1.7,
+          "kind": "cast",
+          "label": "bell toll 2"
+        }
+      ]
+    },
+    {
+      "id": "victory",
+      "label": "Victory",
+      "durationSec": 3,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat (collapse)",
+      "durationSec": 2.6,
+      "loop": false,
+      "rootSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "signature"
+  ],
+  "weapons": {
+    "primary": {
+      "id": "ge-halberd",
+      "name": "Verdigris Ge (dagger-axe)",
+      "len": 116,
+      "foreGrip": 26,
+      "holster": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0,
+          -13
+        ],
+        "pitch": 1.15,
+        "yaw": 3.141592653589793,
+        "z": -4
+      },
+      "sockets": [
+        {
+          "name": "blade-tip",
+          "dist": 112
+        },
+        {
+          "name": "spear-cap",
+          "dist": 116
+        },
+        {
+          "name": "butt",
+          "dist": -54
+        }
+      ]
+    },
+    "secondary": {
+      "id": "spirit-bell",
+      "name": "Bronze Spirit Bell",
+      "len": 28,
+      "holster": {
+        "joint": "pelvis",
+        "offset": [
+          17,
+          -2,
+          3
+        ],
+        "pitch": -1.45,
+        "yaw": 0.2,
+        "z": 3
+      },
+      "sockets": [
+        {
+          "name": "mouth",
+          "dist": 28
+        },
+        {
+          "name": "handle",
+          "dist": -9
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "id": "supernatural-leap",
+      "label": "Supernatural Leap",
+      "clip": "supernatural-leap",
+      "durationSec": 2.4,
+      "params": {
+        "distance": 154,
+        "height": 128,
+        "color": "#7dffb0"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: bound by ritual, the revenant vaults impossible distances, rigid and upright, trailing grave-light."
+    },
+    {
+      "id": "life-absorb",
+      "label": "Life-energy Absorption",
+      "clip": "life-absorb",
+      "durationSec": 3,
+      "params": {
+        "reach": 118,
+        "color": "#d4ff6a"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: the revenant drinks the warmth of the living; motes of life-force stream into its chest."
+    },
+    {
+      "id": "summon",
+      "label": "Cursed Undead Summoning",
+      "clip": "summon",
+      "durationSec": 3,
+      "params": {
+        "minions": 3,
+        "color": "#7dffb0"
+      },
+      "loreStatus": "proposed",
+      "lore": "Proposed lore: the spirit bell tolls; the ground splits and lesser cursed dead rise to serve."
+    }
+  ],
+  "poseChannels": {
+    "fx1": "talisman / energy flare",
+    "fx2": "bell-ring swing & channel glow"
+  },
+  "palette": {
+    "skin": "#9db39f",
+    "skinShade": "#47594f",
+    "robe": "#27314c",
+    "robeHi": "#40507a",
+    "sage": "#86a58b",
+    "linen": "#cbbf9b",
+    "sash": "#6b2b2b",
+    "jade": "#74b79a",
+    "bronze": "#9b7638",
+    "verdi": "#5f9078",
+    "hat": "#15131b",
+    "paper": "#dcc77a",
+    "ink": "#a3231f",
+    "hair": "#8d9396",
+    "nail": "#cdc4a6",
+    "glow": "#9dffb8"
+  },
+  "generated": "code-only (React/TypeScript SVG, procedural rig, resvg raster)"
+}

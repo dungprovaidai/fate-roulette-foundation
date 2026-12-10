@@ -1,12 +1,18 @@
 {
-  "name": "react-vite-tailwind",
+  "name": "fate-roulette-studio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "sync": "node scripts/sync-registry.mjs",
+    "predev": "npm run sync",
     "dev": "vite",
+    "prebuild": "npm run sync",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.engine.json",
+    "pretest": "npm run sync",
+    "test": "tsx --test engine/tests/registry.test.ts src/studio/catalog.test.tsx"
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",
@@ -30,7 +36,6 @@
     "tailwindcss": "4.1.17",
     "tsx": "^4.23.15",
     "typescript": "5.9.3",
-    "vite": "7.3.7",
-    "vite-plugin-singlefile": "2.3.0"
+    "vite": "7.3.7"
   }
 }

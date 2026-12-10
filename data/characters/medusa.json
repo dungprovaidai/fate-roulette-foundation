@@ -1,0 +1,44 @@
+{
+  "id": "medusa",
+  "name": "Medusa",
+  "nameVi": "Nữ yêu rắn Medusa",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Greek mythology — original interpretation",
+  "loreStatus": "proposed",
+  "powers": [
+    "Petrifying Gaze",
+    "Serpent Strike",
+    "Stone Curse"
+  ],
+  "limits": [
+    "Gaze needs line of sight",
+    "Reflections and averted eyes block the gaze",
+    "Slow to reposition on land"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 03 proposed design (code-generated). Awaiting owner approval; not approved, not appeared in any episode. Abilities are proposed lore.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/medusa/v001/portrait.png",
+    "designSheet": "assets/characters/medusa/v001/design-sheet.png",
+    "rig": "engine/characters/mythic-beasts/medusa/v001/",
+    "voice": null,
+    "description": "Gorgon sorceress on an emerald serpent tail, 13 independent hair snakes, gold-and-lapis garments, bronze harpe.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

@@ -25,5 +25,22 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "approved": false,
+    "portrait": "assets/characters/thor/v001/portrait.png",
+    "designSheet": "assets/characters/thor/v001/design-sheet.png",
+    "rig": "engine/characters/death-thunder/characters/thor/",
+    "description": "Original weathered red-bearded thunder god in riveted bronze-and-iron armour, wolf-fur mantle, storm-grey cloak, iron rune circlet and the rune-bound war-hammer Stormward. No winged helm, no red cape.",
+    "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+    "proposedPowers": [
+      "Thunder and hammer",
+      "Lightning strike",
+      "Hammer throw and recall",
+      "Thunder shockwave"
+    ],
+    "loreStatus": "proposed",
+    "status": "proposed-unapproved"
+  }
 }

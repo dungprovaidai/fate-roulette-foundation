@@ -1,0 +1,48 @@
+{
+  "id": "nine-lived-black-cat",
+  "name": "Nine-Lived Black Cat",
+  "nameVi": "Mèo đen chín mạng",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Folklore / original interpretation",
+  "loreStatus": "proposed",
+  "powers": [
+    "Life sacrifice",
+    "Protective teleportation",
+    "Supernatural luck"
+  ],
+  "limits": [
+    "Every life spent is gone until restored by the story",
+    "Teleportation only reaches a threatened ally"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "New batch-05 candidate; proposed lore, no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "approved": false,
+    "portrait": "assets/characters/nine-lived-black-cat/v001/portrait.png",
+    "designSheet": "assets/characters/nine-lived-black-cat/v001/design-sheet.png",
+    "rig": "engine/characters/death-thunder/characters/nine-lived-black-cat/",
+    "description": "Sleek stylized black cat with luminous amber slit-pupil eyes, silver moon-charm collar and nine floating spectral life flames.",
+    "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+    "proposedPowers": [
+      "Life sacrifice",
+      "Protective teleportation",
+      "Supernatural luck"
+    ],
+    "loreStatus": "proposed",
+    "status": "proposed-unapproved"
+  }
+}

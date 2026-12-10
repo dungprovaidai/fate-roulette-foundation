@@ -1,0 +1,43 @@
+{
+  "id": "kraken",
+  "name": "Kraken",
+  "nameVi": "Thủy quái Kraken",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Scandinavian maritime folklore (original design)",
+  "loreStatus": "proposed",
+  "powers": [
+    "Tentacle Assault",
+    "Whirlpool Creation — Maelstrom",
+    "Ink Cloud — Abyssal Veil"
+  ],
+  "limits": [
+    "Colossal scale limits movement in confined or shallow spaces",
+    "Must stay near deep water to use Maelstrom"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/kraken/v001/portrait.png",
+    "designSheet": "assets/characters/kraken/v001/design-sheet.png",
+    "rig": "engine/characters/ocean-nightmares/characters/kraken/index.ts",
+    "voice": null,
+    "description": "Bullet-shaped mantle with side fins towering over two huge amber eyes and a ring of eight coiling, sucker-lined arms.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

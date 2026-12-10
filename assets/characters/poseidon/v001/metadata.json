@@ -1,0 +1,350 @@
+{
+  "id": "poseidon",
+  "version": "v001",
+  "status": "proposed-unapproved",
+  "heightM": 2.6,
+  "unitsHeight": 505,
+  "weapon": {
+    "id": "thalassarch",
+    "label": "Trident “Thalassarch”",
+    "stowedLabel": "Slung across the back"
+  },
+  "palette": [
+    {
+      "name": "Abyssal teal",
+      "hex": "#1b7b8b"
+    },
+    {
+      "name": "Tide gold",
+      "hex": "#d3a64a"
+    },
+    {
+      "name": "Deep navy",
+      "hex": "#10295a"
+    },
+    {
+      "name": "Sea silver",
+      "hex": "#e9f1f3"
+    },
+    {
+      "name": "Coral",
+      "hex": "#e2655c"
+    },
+    {
+      "name": "Tide glow",
+      "hex": "#7ff8ea"
+    }
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — trident planted",
+      "category": "idle",
+      "frames": 150,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — deep tide breath",
+      "category": "idle",
+      "frames": 110,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "walk",
+      "label": "Walk — regal stride",
+      "category": "locomotion",
+      "frames": 46,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 23
+      }
+    },
+    {
+      "id": "run",
+      "label": "Run — surging charge",
+      "category": "locomotion",
+      "frames": 28,
+      "loop": true,
+      "contacts": {
+        "footL": 0,
+        "footR": 14
+      }
+    },
+    {
+      "id": "turn",
+      "label": "Turn — about face",
+      "category": "locomotion",
+      "frames": 40,
+      "loop": false,
+      "contacts": {
+        "pivot": 14
+      }
+    },
+    {
+      "id": "alert",
+      "label": "Alert — scanning the waves",
+      "category": "idle",
+      "frames": 84,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "ready",
+      "label": "Ready — trident guard",
+      "category": "idle",
+      "frames": 90,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "jab",
+      "label": "Attack I — trident thrust",
+      "category": "attack",
+      "frames": 40,
+      "loop": false,
+      "contacts": {
+        "anticipation": 8,
+        "contact": 15,
+        "release": 24
+      }
+    },
+    {
+      "id": "sweep",
+      "label": "Attack II — sweeping haft",
+      "category": "attack",
+      "frames": 48,
+      "loop": false,
+      "contacts": {
+        "anticipation": 10,
+        "contact": 19,
+        "release": 30
+      }
+    },
+    {
+      "id": "slam",
+      "label": "Attack III — tidal crash",
+      "category": "attack",
+      "frames": 70,
+      "loop": false,
+      "contacts": {
+        "anticipation": 20,
+        "contact": 30,
+        "release": 42
+      }
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — tide sidestep",
+      "category": "defense",
+      "frames": 30,
+      "loop": false,
+      "contacts": {
+        "launch": 6,
+        "land": 20
+      }
+    },
+    {
+      "id": "defend",
+      "label": "Defense — trident parry",
+      "category": "defense",
+      "frames": 44,
+      "loop": false,
+      "contacts": {
+        "brace": 10,
+        "impact": 18
+      }
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction",
+      "category": "reaction",
+      "frames": 26,
+      "loop": false,
+      "contacts": {
+        "impact": 4
+      }
+    },
+    {
+      "id": "injured",
+      "label": "Injured — leaning on the trident",
+      "category": "reaction",
+      "frames": 96,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "cast_tide",
+      "label": "Ability — Tide Command",
+      "category": "ability",
+      "frames": 84,
+      "loop": false,
+      "contacts": {
+        "anticipation": 12,
+        "contact": 30,
+        "release": 46
+      }
+    },
+    {
+      "id": "barrier",
+      "label": "Ability — Tidal Barrier",
+      "category": "ability",
+      "frames": 84,
+      "loop": false,
+      "contacts": {
+        "anticipation": 18,
+        "contact": 28,
+        "release": 46
+      }
+    },
+    {
+      "id": "spear_strike",
+      "label": "Ability — Leviathan Lance",
+      "category": "ability",
+      "frames": 80,
+      "loop": false,
+      "contacts": {
+        "anticipation": 16,
+        "contact": 28,
+        "release": 30
+      }
+    },
+    {
+      "id": "victory",
+      "label": "Victory — trident to the sky",
+      "category": "emote",
+      "frames": 100,
+      "loop": true,
+      "contacts": {}
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — the tide recedes",
+      "category": "emote",
+      "frames": 80,
+      "loop": false,
+      "contacts": {
+        "kneel": 30
+      }
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "tempest"
+  ],
+  "abilities": [
+    {
+      "id": "tide-command",
+      "label": "Water Manipulation — Tide Command",
+      "clip": "cast_tide",
+      "frames": 84,
+      "contact": 30,
+      "loreStatus": "proposed",
+      "params": {
+        "streams": 5,
+        "reach": 420
+      },
+      "description": "Poseidon draws living streams of sea-water from the air and orbits them around his arms before hurling them at a target."
+    },
+    {
+      "id": "tidal-barrier",
+      "label": "Tidal Barrier",
+      "clip": "barrier",
+      "frames": 84,
+      "contact": 28,
+      "loreStatus": "proposed",
+      "params": {
+        "height": 380,
+        "width": 360
+      },
+      "description": "He drives the trident into the ground and a curling wall of water rises to shield allies from every direction of attack."
+    },
+    {
+      "id": "leviathan-lance",
+      "label": "Oceanic Spear Strike — Leviathan Lance",
+      "clip": "spear_strike",
+      "frames": 80,
+      "contact": 28,
+      "loreStatus": "proposed",
+      "params": {
+        "range": 640
+      },
+      "description": "A lunging thrust releases a spiralling lance of compressed seawater that pierces through its target with a shock-ring."
+    }
+  ],
+  "sockets": [
+    {
+      "id": "ground-l",
+      "kind": "ground"
+    },
+    {
+      "id": "ground-r",
+      "kind": "ground"
+    },
+    {
+      "id": "hand-l",
+      "kind": "effect"
+    },
+    {
+      "id": "hand-r",
+      "kind": "weapon-grip"
+    },
+    {
+      "id": "weapon-tip",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "weapon-prong-l",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "weapon-prong-r",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "weapon-hub",
+      "kind": "effect"
+    },
+    {
+      "id": "weapon-butt",
+      "kind": "weapon-contact"
+    },
+    {
+      "id": "eyes",
+      "kind": "face"
+    },
+    {
+      "id": "head-top",
+      "kind": "effect"
+    }
+  ],
+  "cams": {
+    "full": {
+      "cx": 0,
+      "cy": -255,
+      "h": 620
+    },
+    "face": {
+      "cx": 6,
+      "cy": -440,
+      "h": 200
+    },
+    "portrait": {
+      "cx": 8,
+      "cy": -418,
+      "h": 400
+    }
+  },
+  "source": "engine/characters/ocean-nightmares/characters/poseidon/index.ts",
+  "provenance": "Generated entirely by procedural TypeScript/SVG code. No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

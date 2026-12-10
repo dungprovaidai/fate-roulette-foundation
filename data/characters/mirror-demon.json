@@ -1,0 +1,58 @@
+{
+  "id": "mirror-demon",
+  "name": "Mirror Demon",
+  "nameVi": "Quỷ gương",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original concept",
+  "loreStatus": "proposed",
+  "powers": [
+    "Reflection and shattering"
+  ],
+  "limits": [
+    "Bound by story-specific supernatural rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Proposed Batch 02 candidate; no confirmed appearance or approved design.",
+  "proposedAbilities": [
+    {
+      "id": "reflection-cloning",
+      "name": "Reflection Cloning",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "mirror-imprisonment",
+      "name": "Mirror Imprisonment",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "body-fragmentation",
+      "name": "Body Fragmentation",
+      "loreStatus": "proposed"
+    }
+  ],
+  "proposedVisual": {
+    "version": 1,
+    "status": "proposed-unapproved",
+    "portrait": "assets/characters/mirror-demon/v001/portrait.png",
+    "designSheet": "assets/characters/mirror-demon/v001/design-sheet.png",
+    "rig": "assets/characters/mirror-demon/v001/rig.ts",
+    "package": "assets/characters/mirror-demon/v001/index.ts",
+    "metadata": "assets/characters/mirror-demon/v001/metadata.json",
+    "rights": "original-procedural-code-only",
+    "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+    "approved": false
+  }
+}

@@ -25,5 +25,22 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "approved": false,
+    "portrait": "assets/characters/jormungandr/v001/portrait.png",
+    "designSheet": "assets/characters/jormungandr/v001/design-sheet.png",
+    "rig": "engine/characters/death-thunder/characters/jormungandr/",
+    "description": "Colossal tide-wyrm with deep sea-green scales, bronze rune bands, ivory belly plates, horned crowned skull, flared frill, venom fangs and glowing toxic eyes.",
+    "rights": "original-procedural-code-only (no external art, models, or AI imagery)",
+    "proposedPowers": [
+      "Giant serpent",
+      "Oceanic eruption",
+      "Venom storm",
+      "Gigantic constriction"
+    ],
+    "loreStatus": "proposed",
+    "status": "proposed-unapproved"
+  }
 }

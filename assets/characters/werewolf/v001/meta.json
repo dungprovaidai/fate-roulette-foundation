@@ -1,0 +1,306 @@
+{
+  "id": "werewolf",
+  "name": "Werewolf",
+  "nameVi": "Người sói bạc",
+  "role": "protector",
+  "version": 1,
+  "origin": "European folklore — original design",
+  "archetype": "Silver-gray guardian lycan",
+  "heightPx": 250,
+  "rigType": "digitigrade biped ⇄ quadruped (shared skeleton, ground-targeted forelimb IK, FK tail)",
+  "description": "Heavily muscled silver-gray wolf-man with a mobile expressive muzzle, ears and brows, a ruffed mane, torn trousers, silver-banded wrists and a moonsilver chain. Runs on two legs or drops to all fours.",
+  "loreStatus": "proposed",
+  "notes": [
+    "Abilities are proposed lore pending owner approval."
+  ],
+  "assetVersion": "v001",
+  "status": "concept",
+  "rig": "engine/characters/mythic-beasts/werewolf/v001/",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — guardian stance",
+      "group": "ambient",
+      "frames": 110,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — heavy chest, steam",
+      "group": "ambient",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "walk",
+      "label": "Walk — bipedal prowl",
+      "group": "locomotion",
+      "frames": 52,
+      "loop": true,
+      "groundSpeed": 1.9,
+      "contacts": []
+    },
+    {
+      "id": "run",
+      "label": "Run — bipedal sprint",
+      "group": "locomotion",
+      "frames": 30,
+      "loop": true,
+      "groundSpeed": 7.5,
+      "contacts": []
+    },
+    {
+      "id": "walk_quad",
+      "label": "Walk — quadrupedal",
+      "group": "locomotion",
+      "frames": 48,
+      "loop": true,
+      "groundSpeed": 1.9,
+      "contacts": []
+    },
+    {
+      "id": "run_quad",
+      "label": "Run — quadrupedal gallop",
+      "group": "locomotion",
+      "frames": 26,
+      "loop": true,
+      "groundSpeed": 8.5,
+      "contacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — shoulder-led pivot",
+      "group": "locomotion",
+      "frames": 36,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — scent and listen",
+      "group": "ambient",
+      "frames": 64,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — braced guard",
+      "group": "combat",
+      "frames": 70,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack_claw",
+      "label": "Basic attack — rending claw",
+      "group": "combat",
+      "frames": 40,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 15,
+          "type": "hit",
+          "socket": "fx_claw_l"
+        }
+      ]
+    },
+    {
+      "id": "attack_bite",
+      "label": "Secondary attack — snapping bite",
+      "group": "combat",
+      "frames": 46,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 21,
+          "type": "hit",
+          "socket": "fx_mouth"
+        }
+      ]
+    },
+    {
+      "id": "attack_pounce",
+      "label": "Heavy attack — chain-slam pounce",
+      "group": "combat",
+      "frames": 66,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 32,
+          "type": "weapon",
+          "socket": "weapon_tip",
+          "note": "chain weight impact"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — twisting leap aside",
+      "group": "combat",
+      "frames": 30,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Defense — arm-guard brace",
+      "group": "combat",
+      "frames": 40,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — staggered snarl",
+      "group": "reaction",
+      "frames": 28,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "injured",
+      "label": "Injured — limping guard",
+      "group": "reaction",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_regen",
+      "label": "Ability — rapid regeneration",
+      "group": "ability",
+      "frames": 100,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_claws",
+      "label": "Ability — claw assault",
+      "group": "ability",
+      "frames": 96,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_guard",
+      "label": "Ability — protective transformation",
+      "group": "ability",
+      "frames": 120,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — moon howl",
+      "group": "emote",
+      "frames": 100,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — collapse to one knee",
+      "group": "reaction",
+      "frames": 80,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "howl"
+  ],
+  "abilities": [
+    {
+      "id": "rapid-regeneration",
+      "label": "Rapid Regeneration",
+      "description": "Silver threads of light stitch torn flesh closed; wounds knit in seconds and the Werewolf rises restored.",
+      "frames": 100,
+      "clip": "ability_regen",
+      "loreStatus": "proposed",
+      "params": {
+        "healRate": 1
+      }
+    },
+    {
+      "id": "claw-assault",
+      "label": "Claw Assault",
+      "description": "A relentless alternating flurry; each rake leaves a luminous silver crescent and raked furrows in the ground.",
+      "frames": 96,
+      "clip": "ability_claws",
+      "loreStatus": "proposed",
+      "params": {
+        "hits": 5,
+        "interval": 14
+      }
+    },
+    {
+      "id": "protective-transformation",
+      "label": "Protective Transformation",
+      "description": "The Werewolf rears up into guardian form: fur flares silver, a moonlit aegis dome forms and a crescent halo crowns the pack-defender.",
+      "frames": 120,
+      "clip": "ability_guard",
+      "loreStatus": "proposed",
+      "params": {
+        "domeRadius": 190
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "id": "moonsilver-chain",
+      "label": "Moonsilver chain-flail",
+      "length": 175
+    }
+  ],
+  "sockets": [
+    "root",
+    "head",
+    "chest",
+    "pelvis",
+    "hand_l",
+    "hand_r",
+    "weapon_grip",
+    "weapon_tip",
+    "ground_l",
+    "ground_r",
+    "fx_eyes",
+    "fx_mouth",
+    "fx_chest",
+    "fx_back"
+  ],
+  "assets": {
+    "portrait": "assets/characters/werewolf/v001/portrait.png",
+    "designSheet": "assets/characters/werewolf/v001/design-sheet.png",
+    "turnaround": "assets/characters/werewolf/v001/turnaround.png",
+    "expressions": "assets/characters/werewolf/v001/expressions/"
+  },
+  "provenance": "Generated entirely by source code (procedural SVG/TS). No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

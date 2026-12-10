@@ -1,0 +1,42 @@
+{
+  "id": "ancient-jiangshi",
+  "name": "Ancient Jiangshi",
+  "nameVi": "Cương thi cổ đại",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Chinese folklore",
+  "loreStatus": "proposed",
+  "powers": [
+    "Supernatural Leap",
+    "Life-energy Absorption",
+    "Cursed Undead Summoning"
+  ],
+  "limits": [
+    "Proposed lore; bound by story-specific rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/ancient-jiangshi/v001/portrait.png",
+    "designSheet": "assets/characters/ancient-jiangshi/v001/design-sheet.png",
+    "rig": "engine/characters/undead-hunters/characters/ancient-jiangshi/v001",
+    "voice": null,
+    "description": "Procedural code-built Ancient Jiangshi (hunter); awaiting owner approval.",
+    "rights": "original-code-generated",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

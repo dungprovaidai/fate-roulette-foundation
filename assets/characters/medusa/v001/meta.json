@@ -1,0 +1,299 @@
+{
+  "id": "medusa",
+  "name": "Medusa",
+  "nameVi": "Nữ yêu rắn Medusa",
+  "role": "hunter",
+  "version": 1,
+  "origin": "Greek mythology — original interpretation",
+  "archetype": "Serpent-haired gorgon sorceress",
+  "heightPx": 232,
+  "rigType": "lamia: humanoid upper body + spline serpent tail (no legs) + 13 independent snake hair chains",
+  "description": "Regal, severe gorgon with olive skin, emerald-scaled tail, ornate gold-and-lapis garments, a diadem, slit-pupil eyes that glow when she gazes, and thirteen living snakes with independent behaviour.",
+  "loreStatus": "proposed",
+  "notes": [
+    "Abilities are proposed lore pending owner approval.",
+    "Original interpretation; not derived from any commercial adaptation."
+  ],
+  "assetVersion": "v001",
+  "status": "concept",
+  "rig": "engine/characters/mythic-beasts/medusa/v001/",
+  "clips": [
+    {
+      "id": "idle",
+      "label": "Idle — poised coil",
+      "group": "ambient",
+      "frames": 120,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "breathe",
+      "label": "Breathing — slow, hypnotic",
+      "group": "ambient",
+      "frames": 90,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "slither",
+      "label": "Walk — slither glide",
+      "group": "locomotion",
+      "frames": 64,
+      "loop": true,
+      "groundSpeed": 1.6,
+      "contacts": []
+    },
+    {
+      "id": "glide",
+      "label": "Run — fast pursuit glide",
+      "group": "locomotion",
+      "frames": 34,
+      "loop": true,
+      "groundSpeed": 6.2,
+      "contacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Turn — coil pivot",
+      "group": "locomotion",
+      "frames": 40,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "alert",
+      "label": "Alert — rearing watch",
+      "group": "ambient",
+      "frames": 64,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ready",
+      "label": "Ready — coiled guard",
+      "group": "combat",
+      "frames": 80,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "attack_slash",
+      "label": "Basic attack — harpe slash",
+      "group": "combat",
+      "frames": 44,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 16,
+          "type": "weapon",
+          "socket": "weapon_blade"
+        }
+      ]
+    },
+    {
+      "id": "attack_tail",
+      "label": "Secondary attack — tail whip",
+      "group": "combat",
+      "frames": 48,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 20,
+          "type": "hit",
+          "socket": "fx_tail_tip"
+        }
+      ]
+    },
+    {
+      "id": "attack_heavy",
+      "label": "Heavy attack — rearing lunge strike",
+      "group": "combat",
+      "frames": 66,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": [
+        {
+          "frame": 31,
+          "type": "weapon",
+          "socket": "weapon_tip"
+        }
+      ]
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge — serpentine sway",
+      "group": "combat",
+      "frames": 30,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defend",
+      "label": "Defense — veil guard",
+      "group": "combat",
+      "frames": 48,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "hit",
+      "label": "Hit reaction — recoil and hiss",
+      "group": "reaction",
+      "frames": 30,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "injured",
+      "label": "Injured — labored coil",
+      "group": "reaction",
+      "frames": 84,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "retreat",
+      "label": "Retreat — backward slither",
+      "group": "locomotion",
+      "frames": 64,
+      "loop": true,
+      "groundSpeed": -1.5,
+      "contacts": []
+    },
+    {
+      "id": "ability_gaze",
+      "label": "Ability — petrifying gaze",
+      "group": "ability",
+      "frames": 100,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_snake",
+      "label": "Ability — serpent strike",
+      "group": "ability",
+      "frames": 80,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "ability_curse",
+      "label": "Ability — stone curse",
+      "group": "ability",
+      "frames": 110,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "victory",
+      "label": "Victory — regal sneer",
+      "group": "emote",
+      "frames": 100,
+      "loop": true,
+      "groundSpeed": 0,
+      "contacts": []
+    },
+    {
+      "id": "defeat",
+      "label": "Defeat — collapse of coils",
+      "group": "reaction",
+      "frames": 90,
+      "loop": false,
+      "groundSpeed": 0,
+      "contacts": []
+    }
+  ],
+  "expressions": [
+    "neutral",
+    "angry",
+    "fearful",
+    "confident",
+    "surprised",
+    "exhausted",
+    "injured",
+    "petrify"
+  ],
+  "abilities": [
+    {
+      "id": "petrifying-gaze",
+      "label": "Petrifying Gaze",
+      "description": "Her eyes ignite; a sickly emerald beam sweeps forward and everything it touches drains to cracked grey stone.",
+      "frames": 100,
+      "clip": "ability_gaze",
+      "loreStatus": "proposed",
+      "params": {
+        "range": 300,
+        "stoneColor": "#9a9a96"
+      }
+    },
+    {
+      "id": "serpent-strike",
+      "label": "Serpent Strike",
+      "description": "Every snake in her hair lunges at once on elongated bodies, hissing, fangs bared; venom sprays on impact.",
+      "frames": 80,
+      "clip": "ability_snake",
+      "loreStatus": "proposed",
+      "params": {
+        "reach": 170,
+        "snakes": 13
+      }
+    },
+    {
+      "id": "stone-curse",
+      "label": "Stone Curse",
+      "description": "A gorgon sigil flares on the ground; stone spikes and a creeping grey frost erupt toward the victim, floating pebbles orbit the glyph.",
+      "frames": 110,
+      "clip": "ability_curse",
+      "loreStatus": "proposed",
+      "params": {
+        "sigilRadius": 140,
+        "pillars": 9
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "id": "bronze-harpe",
+      "label": "Bronze harpe sickle-sword",
+      "length": 124
+    }
+  ],
+  "sockets": [
+    "root",
+    "head",
+    "chest",
+    "pelvis",
+    "hand_l",
+    "hand_r",
+    "weapon_grip",
+    "weapon_tip",
+    "ground_l",
+    "ground_r",
+    "fx_eyes",
+    "fx_mouth",
+    "fx_chest",
+    "fx_back"
+  ],
+  "assets": {
+    "portrait": "assets/characters/medusa/v001/portrait.png",
+    "designSheet": "assets/characters/medusa/v001/design-sheet.png",
+    "turnaround": "assets/characters/medusa/v001/turnaround.png",
+    "expressions": "assets/characters/medusa/v001/expressions/"
+  },
+  "provenance": "Generated entirely by source code (procedural SVG/TS). No AI imagery, no downloaded art.",
+  "rights": "original-procedural-code"
+}

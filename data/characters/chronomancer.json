@@ -1,0 +1,58 @@
+{
+  "id": "chronomancer",
+  "name": "Chronomancer",
+  "nameVi": "Pháp sư thời gian",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original concept",
+  "loreStatus": "proposed",
+  "powers": [
+    "Time manipulation"
+  ],
+  "limits": [
+    "Bound by story-specific supernatural rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Proposed Batch 02 candidate; no confirmed appearance or approved design.",
+  "proposedAbilities": [
+    {
+      "id": "time-freeze",
+      "name": "Localized Time Freeze",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "rewind-illusion",
+      "name": "Rewind Illusion",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "temporal-acceleration",
+      "name": "Temporal Acceleration",
+      "loreStatus": "proposed"
+    }
+  ],
+  "proposedVisual": {
+    "version": 1,
+    "status": "proposed-unapproved",
+    "portrait": "assets/characters/chronomancer/v001/portrait.png",
+    "designSheet": "assets/characters/chronomancer/v001/design-sheet.png",
+    "rig": "assets/characters/chronomancer/v001/rig.ts",
+    "package": "assets/characters/chronomancer/v001/index.ts",
+    "metadata": "assets/characters/chronomancer/v001/metadata.json",
+    "rights": "original-procedural-code-only",
+    "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+    "approved": false
+  }
+}

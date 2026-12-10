@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "53d8275",
+  "batches": [
+    {
+      "id": "folklore",
+      "archive": "fate-roulette-character-studio.zip",
+      "sha256": "3340b8e0f7cf0a6d8414a247c2c604b90a86300998ec34948cc2676310357632",
+      "characterIds": [
+        "kuchisake-onna",
+        "blind-hunter",
+        "ma-da",
+        "thay-phap"
+      ],
+      "sourceRoots": {
+        "engine/characters/": "engine/characters/folklore/"
+      },
+      "reusedSourceFiles": 0
+    },
+    {
+      "id": "cursed-warriors",
+      "archive": "fate-roulette-character-studi1o.zip",
+      "sha256": "5bbbfa59fd232fcdc05abbb5a122068d8831a789e819bb2ac77b7c5512c2899b",
+      "characterIds": [
+        "cu-chulainn",
+        "dullahan",
+        "mirror-demon",
+        "chronomancer"
+      ],
+      "sourceRoots": {
+        "engine/studio/": "engine/studio/",
+        "assets/characters/": "assets/characters/"
+      },
+      "reusedSourceFiles": 0
+    },
+    {
+      "id": "mythic-beasts",
+      "archive": "fate-roulette-character-studio(1).zip",
+      "sha256": "0b782965006b2e6c04a644bb062275e432eb1bc7258cac1a7bf26c13b1a27af4",
+      "characterIds": [
+        "wendigo",
+        "werewolf",
+        "medusa",
+        "sun-wukong"
+      ],
+      "sourceRoots": {
+        "engine/characters/": "engine/characters/mythic-beasts/"
+      },
+      "reusedSourceFiles": 0
+    },
+    {
+      "id": "ocean-nightmares",
+      "archive": "new-chat.zip",
+      "sha256": "43014245d3101b1c08eeccf8af37885f94e1fa23d17ae4f4d9e5d868e008a681",
+      "characterIds": [
+        "kraken",
+        "poseidon",
+        "boogeyman",
+        "toy-general"
+      ],
+      "sourceRoots": {
+        "src/engine/": "engine/characters/ocean-nightmares/"
+      },
+      "reusedSourceFiles": 2
+    },
+    {
+      "id": "death-thunder",
+      "archive": "death-and-thunder-characters.zip",
+      "sha256": "5fb15d98430eae381b3dd5eee50abd041d9f87683004496379a6ac6f8395b6e6",
+      "characterIds": [
+        "grim-reaper",
+        "nine-lived-black-cat",
+        "jormungandr",
+        "thor"
+      ],
+      "sourceRoots": {
+        "src/characters/": "engine/characters/death-thunder/characters/",
+        "src/engine/": "engine/characters/death-thunder/runtime/"
+      },
+      "reusedSourceFiles": 0
+    },
+    {
+      "id": "undead-hunters",
+      "archive": "undead-hunters-character-assets.zip",
+      "sha256": "8845be00d4b976e693d75c19afeef17f86fad2c44e1628f4da63d6d317f7335b",
+      "characterIds": [
+        "dracula",
+        "ancient-jiangshi",
+        "nezha",
+        "van-helsing"
+      ],
+      "sourceRoots": {
+        "engine/": "engine/characters/undead-hunters/"
+      },
+      "reusedSourceFiles": 0
+    }
+  ]
+}

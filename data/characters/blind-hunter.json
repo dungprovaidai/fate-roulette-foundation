@@ -25,5 +25,22 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/blind-hunter/v001/portrait.png",
+    "designSheet": "assets/characters/blind-hunter/v001/design-sheet.png",
+    "rig": "engine/characters/folklore/blind-hunter/v001/index.ts",
+    "voice": null,
+    "description": "He hears the lie before it is spoken. Disciplined, economical. Charcoal travelling coat over black tunic, wide crimson-brown sash, bound leather bracers and shin wraps, silk blindfold with silver stitching, silver blade with three bells on the pommel.",
+    "rights": "original-code-generated; owner approval pending",
+    "approved": false,
+    "status": "proposed-unapproved",
+    "proposedPowers": [
+      "Heightened hearing",
+      "Echolocation (proposed)",
+      "Precision counterattack (proposed)",
+      "Ground vibration perception (proposed)"
+    ]
+  }
 }

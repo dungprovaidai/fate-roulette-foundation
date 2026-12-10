@@ -25,5 +25,22 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/thay-phap/v001/portrait.png",
+    "designSheet": "assets/characters/thay-phap/v001/design-sheet.png",
+    "rig": "engine/characters/folklore/thay-phap/v001/index.ts",
+    "voice": null,
+    "description": "Where the ward is drawn, the dark stops. Composed middle-aged ritualist: black wrapped headcloth with vermilion band, indigo layered robe with gold hem, red-brown vest with bát-quái medallion, vermilion sash with hanging charms, prayer beads, cream trousers, and a carved peach-wood sword with bronze coins and a red tassel.",
+    "rights": "original-code-generated; owner approval pending",
+    "approved": false,
+    "status": "proposed-unapproved",
+    "proposedPowers": [
+      "Protective wards",
+      "Protective talismans (proposed)",
+      "Sealing formations (proposed)",
+      "Spiritual purification (proposed)"
+    ]
+  }
 }

@@ -3,8 +3,9 @@
 // Usage: node scripts/sync-registry.mjs
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readDir = (d) => {
   const dir = path.join(root, d);
   if (!fs.existsSync(dir)) return [];

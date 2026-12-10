@@ -25,5 +25,51 @@
     "description": "",
     "rights": "not-created"
   },
-  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design.",
+  "proposedVisual": {
+    "version": 1,
+    "status": "proposed-unapproved",
+    "portrait": "assets/characters/dullahan/v001/portrait.png",
+    "designSheet": "assets/characters/dullahan/v001/design-sheet.png",
+    "rig": "assets/characters/dullahan/v001/rig.ts",
+    "package": "assets/characters/dullahan/v001/index.ts",
+    "metadata": "assets/characters/dullahan/v001/metadata.json",
+    "rights": "original-procedural-code-only",
+    "note": "Not approved. `visual` stays at version 0 until the owner approves; no episode appearance is recorded.",
+    "approved": false,
+    "proposedPowers": [
+      {
+        "id": "spectral-charge",
+        "name": "Spectral Charge",
+        "loreStatus": "proposed"
+      },
+      {
+        "id": "cursed-gaze",
+        "name": "Cursed Gaze",
+        "loreStatus": "proposed"
+      },
+      {
+        "id": "ghost-cavalry",
+        "name": "Ghost Cavalry Summoning",
+        "loreStatus": "proposed"
+      }
+    ]
+  },
+  "proposedAbilities": [
+    {
+      "id": "spectral-charge",
+      "name": "Spectral Charge",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "cursed-gaze",
+      "name": "Cursed Gaze",
+      "loreStatus": "proposed"
+    },
+    {
+      "id": "ghost-cavalry",
+      "name": "Ghost Cavalry Summoning",
+      "loreStatus": "proposed"
+    }
+  ]
 }

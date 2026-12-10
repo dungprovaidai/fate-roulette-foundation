@@ -1,0 +1,43 @@
+{
+  "id": "boogeyman",
+  "name": "The Boogeyman",
+  "nameVi": "Ông Ba Bị",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Vietnamese folklore, Ông Ba Bị (original design)",
+  "loreStatus": "proposed",
+  "powers": [
+    "Shadow Movement — Shadow Step",
+    "Supernatural Capture — The Hungry Sack",
+    "Nightmare Manifestation"
+  ],
+  "limits": [
+    "The sack must be opened to capture",
+    "Shadow Step needs unlit ground"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 04 proposal. Design unapproved; abilities are proposed lore; no episode appearance.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/boogeyman/v001/portrait.png",
+    "designSheet": "assets/characters/boogeyman/v001/design-sheet.png",
+    "rig": "engine/characters/ocean-nightmares/characters/boogeyman/index.ts",
+    "voice": null,
+    "description": "Impossibly tall stooped shape under a torn conical hat, shredded coat hem, spider-long arms and a sack bigger than its torso.",
+    "rights": "original-procedural-code",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}

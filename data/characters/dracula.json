@@ -1,0 +1,42 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "nameVi": "Dracula",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Gothic horror",
+  "loreStatus": "proposed",
+  "powers": [
+    "Bat Swarm Transformation",
+    "Blood Magic",
+    "Mist Movement"
+  ],
+  "limits": [
+    "Proposed lore; bound by story-specific rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Batch 06 asset package. Not approved, not yet appeared in any episode.",
+  "proposedVisual": {
+    "version": 1,
+    "portrait": "assets/characters/dracula/v001/portrait.png",
+    "designSheet": "assets/characters/dracula/v001/design-sheet.png",
+    "rig": "engine/characters/undead-hunters/characters/dracula/v001",
+    "voice": null,
+    "description": "Procedural code-built Dracula (hunter); awaiting owner approval.",
+    "rights": "original-code-generated",
+    "approved": false,
+    "status": "proposed-unapproved"
+  }
+}
