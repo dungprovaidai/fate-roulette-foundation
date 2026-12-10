@@ -1,0 +1,29 @@
+{
+  "id": "kuchisake-onna",
+  "name": "Kuchisake-onna",
+  "nameVi": "Ma miệng rộng",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Japanese urban legend",
+  "loreStatus": "proposed",
+  "powers": [
+    "Psychological pursuit"
+  ],
+  "limits": [
+    "Story-specific response rule"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

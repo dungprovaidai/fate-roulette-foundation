@@ -1,0 +1,25 @@
+{
+  "id": "new-character",
+  "name": "Character name",
+  "nameVi": "Tên nhân vật",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original or folklore",
+  "loreStatus": "proposed",
+  "powers": [],
+  "limits": [],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": ""
+}

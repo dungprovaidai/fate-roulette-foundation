@@ -1,0 +1,36 @@
+{
+  "id": "ep-001",
+  "title": "Episode title",
+  "status": "draft",
+  "selectionMode": "scripted",
+  "seed": null,
+  "hunters": [],
+  "protectors": [],
+  "setting": "",
+  "survivalRules": [],
+  "synopsis": "",
+  "parts": [
+    {
+      "number": 1,
+      "status": "draft",
+      "publishedAt": null,
+      "url": null,
+      "appearances": []
+    },
+    {
+      "number": 2,
+      "status": "draft",
+      "publishedAt": null,
+      "url": null,
+      "appearances": []
+    }
+  ],
+  "wheelSnapshot": null,
+  "production": {
+    "sourceCommit": null,
+    "scriptPath": null,
+    "renderPath": null,
+    "storyboardPath": null,
+    "audioCuePath": null
+  }
+}

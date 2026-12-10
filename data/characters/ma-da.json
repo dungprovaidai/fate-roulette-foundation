@@ -1,0 +1,29 @@
+{
+  "id": "ma-da",
+  "name": "Ma Da",
+  "nameVi": "Ma Da",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Vietnamese folklore",
+  "loreStatus": "proposed",
+  "powers": [
+    "Water-bound haunting"
+  ],
+  "limits": [
+    "Proposed: weaker far from water"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

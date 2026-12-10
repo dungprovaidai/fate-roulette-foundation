@@ -1,0 +1,29 @@
+{
+  "id": "blind-hunter",
+  "name": "Thợ săn mù",
+  "nameVi": "Thợ săn mù",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original concept",
+  "loreStatus": "proposed",
+  "powers": [
+    "Heightened hearing"
+  ],
+  "limits": [
+    "Cannot see visual cues"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

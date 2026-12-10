@@ -1,0 +1,29 @@
+{
+  "id": "thay-phap",
+  "name": "Thầy pháp",
+  "nameVi": "Thầy pháp",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original archetype",
+  "loreStatus": "proposed",
+  "powers": [
+    "Protective wards"
+  ],
+  "limits": [
+    "Proposed: wards require preparation"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

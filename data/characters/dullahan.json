@@ -1,0 +1,29 @@
+{
+  "id": "dullahan",
+  "name": "Dullahan",
+  "nameVi": "Kỵ sĩ không đầu",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Irish folklore",
+  "loreStatus": "proposed",
+  "powers": [
+    "Spectral mounted pursuer"
+  ],
+  "limits": [
+    "Bound by story-specific supernatural rules"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

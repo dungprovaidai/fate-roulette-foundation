@@ -1,0 +1,29 @@
+{
+  "id": "jormungandr",
+  "name": "Jörmungandr",
+  "nameVi": "Rắn thần tận thế",
+  "aliases": [],
+  "roles": [
+    "hunter"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Norse mythology",
+  "loreStatus": "proposed",
+  "powers": [
+    "Giant serpent"
+  ],
+  "limits": [
+    "Scale limits movement indoors"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

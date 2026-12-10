@@ -1,0 +1,29 @@
+{
+  "id": "cu-chulainn",
+  "name": "Cú Chulainn",
+  "nameVi": "Chiến binh giáo",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Irish mythology",
+  "loreStatus": "proposed",
+  "powers": [
+    "Spear combat"
+  ],
+  "limits": [
+    "Mortal limits unless established otherwise"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

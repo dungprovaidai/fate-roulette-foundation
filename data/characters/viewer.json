@@ -1,0 +1,29 @@
+{
+  "id": "viewer",
+  "name": "The Viewer",
+  "nameVi": "Bạn — người bị truy đuổi",
+  "aliases": [
+    "protagonist"
+  ],
+  "roles": [
+    "protagonist"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Original series avatar",
+  "loreStatus": "proposed",
+  "powers": [],
+  "limits": [
+    "Ordinary human by default"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "Recurring viewer avatar; appearance not approved yet.",
+    "rights": "not-created"
+  },
+  "notes": "Not eligible for hunter or protector wheels. Register alternate outfits as assets, not new identities unless explicitly required."
+}

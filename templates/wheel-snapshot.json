@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "ep-001",
+  "sourceCommit": null,
+  "selectionMode": "scripted",
+  "seed": null,
+  "wheels": [
+    {
+      "role": "hunter",
+      "entries": [],
+      "selectedIds": []
+    },
+    {
+      "role": "protector",
+      "entries": [],
+      "selectedIds": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Optional upstream skills and tools
+These are links, not installed dependencies or vendored files. Only load what the production task actually needs. If the AI can read GitHub only, the Remotion repository is the primary upstream reference; if it cannot access external docs or execute commands, disclose that constraint.
+- Official Remotion Agent Skills: https://github.com/remotion-dev/skills — use for Remotion implementation only. Documentation: https://www.remotion.dev/docs/agents/skills . Suggested installation when supported: `gh skill install remotion-dev/skills`. Check upstream instructions for the actual environment. Record the version/commit when adopted.
+- Agent Skills specification: https://agentskills.io/specification — frontmatter and progressive loading conventions. The local custom skills can be read directly through GitHub; no installation required for a reading agent.
+- FFmpeg documentation: https://ffmpeg.org/documentation.html ; https://ffmpeg.org/ffprobe.html ; https://ffmpeg.org/ffmpeg-filters.html — tools for media validation, subtitle/audio processing, export. Not an installed skill here.
+- Image generation, TTS, and audio synthesis depend on the user's agent capabilities. Do not prescribe an unverified API, voice ID, model or paid service. Do not download arbitrary third-party skills without reviewing instructions and provenance.

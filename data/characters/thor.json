@@ -1,0 +1,29 @@
+{
+  "id": "thor",
+  "name": "Thor",
+  "nameVi": "Thần sấm",
+  "aliases": [],
+  "roles": [
+    "protector"
+  ],
+  "status": "concept",
+  "weight": 1,
+  "origin": "Norse mythology",
+  "loreStatus": "proposed",
+  "powers": [
+    "Thunder and hammer"
+  ],
+  "limits": [
+    "Protecting bystanders limits attack options"
+  ],
+  "visual": {
+    "version": 0,
+    "portrait": null,
+    "designSheet": null,
+    "rig": null,
+    "voice": null,
+    "description": "",
+    "rights": "not-created"
+  },
+  "notes": "Proposed starter candidate; no confirmed appearance or approved design."
+}

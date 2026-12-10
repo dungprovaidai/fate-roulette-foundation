@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "seriesTitle": "Fate Roulette",
+  "language": "vi",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "defaultPartSeconds": 120,
+  "wheelRoles": [
+    "hunter",
+    "protector"
+  ],
+  "wheelImplementation": "not-started",
+  "defaultWeight": 1
+}

@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+.DS_Store
+__pycache__/
